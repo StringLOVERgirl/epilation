@@ -1256,8 +1256,8 @@ header {
     }
 
     .navigation_cont {
-      margin-right: 0;
-      margin-inline: auto;
+      align-self: center;
+    margin-inline: auto;
     }
 
     .middleCont {
