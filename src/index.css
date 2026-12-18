@@ -182,16 +182,37 @@
   }
 
 
-
+.header_cont {
+  height: fit-content;
+  width: 100vw;
+  position: relative;
+  margin-bottom: 3em;
+  /* padding-block: 10em; */
+}
+header {
+  display: flex;
+  height: 100%;
+  flex-direction: column;
+}
+.navigation_cont {
+  margin-top: 2em;
+}
   .upSection {
     height: 80vh;
     width: 100vw;
     overflow-x: hidden;
     position: relative;
-    top: 0;
+    /* top: 0; было*/
+    /* top: 30vh; */
     z-index: 3;
-    border-bottom-left-radius: 40px;
-    border-bottom-right-radius: 40px;
+
+    /* было */
+    /* border-bottom-left-radius: 40px;
+    border-bottom-right-radius: 40px; */
+
+    border-top-left-radius: 40px;
+    border-top-right-radius: 40px;
+    background: url(./assets/epilation_bg.avif) center / cover ;
     overflow: hidden;
     --onPlayOpacity: 1;
   }
@@ -451,7 +472,7 @@
     position: absolute;
     transform: scale(1);
     transition: opacity 1s var(--cubic), transform 1s var(--cubic);
-    background: linear-gradient(var(--darkMainColor), var(--darkMainColor)) repeat;
+    /* background: linear-gradient(var(--darkMainColor), var(--darkMainColor)) repeat; */
   }
 
   .hideviolet {
@@ -901,11 +922,14 @@
     background: url('assets/chekoi.jpeg') center / cover;
   }
 
-
+.text_cont {
+  width: fit-content;
+  /* margin-inline: auto; */
+}
 
   .upTextCont {
-    position: absolute;
-    bottom: 2.5em;
+    /* position: absolute; */
+    /* bottom: 2.5em; */
     width: 100%;
     display: flex;
     overflow: hidden;
@@ -927,9 +951,9 @@
   .meg {
     font-family: inter;
     text-transform: uppercase;
-    color: var(--textColor);
-    font-size: 13em;
-    font-weight: 400;
+    color: #6b6060;
+    font-size: 9em;
+    font-weight: 150;
     display: flex;
     border-radius: 35px;
     transition: transform 1.2s var(--delay) var(--cubic);
@@ -1397,7 +1421,7 @@
 
     .upTextCont {
       flex-direction: column;
-      bottom: 0.5em;
+      /* bottom: 0.5em; */
       z-index: 1;
     }
 
@@ -1513,11 +1537,13 @@ only screen
 
     .upSection {
       height: 83vh;
-      border-radius: 0;
+      /* border-radius: 0; */
     }
 
     .maskBg, .blurBg {
       height: 83vh;
+      width: 100vw;
+      position: absolute;
     }
 
     .link {
@@ -1581,12 +1607,12 @@ only screen
     }
 
     .upTextCont {
-      bottom: 1.25em;
+      /* bottom: 1.25em; */
     }
 
     .upTextLeftCont {
       padding-bottom: 0.25em;
-      min-width: 40vw;
+      /* min-width: 40vw;  было */
     }
 
     .leftup {

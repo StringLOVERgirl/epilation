@@ -165,17 +165,32 @@ export function Up ({userAgent}) {
 
     return (
     <div className={videoState.mainOf} ref={mainCont}>
-        <section className="upSection" ref={topSection}> 
-            <div className="upOutter">
-                <div className="upInner">
-                    <div className="circle"></div>
-                    <div 
+        <div className="header_cont">
+            <header>
+                <div 
                       className={`blurBg ${videoState.blurBg}`} 
                       ref={maskref} 
                       onMouseMove={(ev)=> {if(window.innerWidth >= 600){mask(ev)}}}>
                          <div className="maskBg"></div>
                          <div className="maskBg blurbg2"></div>
-                    </div>
+                </div>
+                <div className="navigation_cont"></div>
+                <div className="text_cont">
+                <Uptext></Uptext>
+                </div>
+            </header>
+        </div>
+        <section className="upSection" ref={topSection}> 
+            <div className="upOutter">
+                <div className="upInner">
+                    <div className="circle"></div>
+                    {/* <div 
+                      className={`blurBg ${videoState.blurBg}`} 
+                      ref={maskref} 
+                      onMouseMove={(ev)=> {if(window.innerWidth >= 600){mask(ev)}}}>
+                         <div className="maskBg"></div>
+                         <div className="maskBg blurbg2"></div>
+                    </div> */}
 
                     <div className={`special ${videoState.class}`}>
                         <video 
@@ -192,7 +207,7 @@ export function Up ({userAgent}) {
                         </video>
                     </div>
 
-                    <Player 
+                    {/* <Player 
                       loop={loop}
                       videoBg={videoBg}
                       playStatus={playStatus}
@@ -200,20 +215,19 @@ export function Up ({userAgent}) {
                       audioref={audioref}
                       topSection={topSection} 
                       videoref={videoref}
-                    ></Player>
+                    ></Player> */}
 
-                    <div className="linkCont">
-                        {/* <div className="elHoyoImg"></div> */}
-                        {/* удалить стили */}
+                    {/* <div className="linkCont">
+                        
                         <div className="linkTextCont">
                             <div className="another">my project</div>
                             <div className="inspBy">
                                 <a className="link" target="_blank" href="https://platform-react-amber.vercel.app/">El Hoyo</a>
                             </div>
                         </div>
-                    </div>
+                    </div> */}
 
-                    <div className="inspiredCont">
+                    {/* <div className="inspiredCont">
                         <div>
                            <div className="insp"></div>
                            <div className="inspTitle">Hierarchy</div>
@@ -221,9 +235,9 @@ export function Up ({userAgent}) {
                         <div className="inspBy">
                             <a className="inspByInner" target="_blank" href="https://www.google.com/search?q=hierarchy+2024">Inspired by</a>
                         </div>
-                    </div>
+                    </div> */}
                     
-                    <Uptext></Uptext>
+                    {/* <Uptext></Uptext> */}
 
                     <div 
                     className={`snowCont 
@@ -243,13 +257,13 @@ export function Up ({userAgent}) {
         <VideoPanel userAgent={userAgent} fullScreen={fullScreen} videoBg={videoBg}></VideoPanel>
         
         <section className="middleSection">
-            <div className="creditsCont">
+            {/* <div className="creditsCont">
                 <div className="creditsRL">
                     <CreditsRL></CreditsRL>
                     <CreditsRL></CreditsRL>
                 </div>
-            </div>
-            <div className="middleBg" ref={middleSection}></div>
+            </div> */}
+            {/* <div className="middleBg" ref={middleSection}></div> */}
         </section>
     </div>)
 }
