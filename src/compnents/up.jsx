@@ -174,7 +174,13 @@ export function Up ({userAgent}) {
                          <div className="maskBg"></div>
                          <div className="maskBg blurbg2"></div>
                 </div>
-                <div className="navigation_cont"></div>
+                {/* <div className="logo_main"></div> */}
+                <div className="navigation_cont">
+                    <div className="nav services">услуги</div>
+                   <div className="nav price">контакты и запись</div>
+                    <div className="nav price">прайс</div>
+
+                </div>
                 <div className="text_cont">
                 <Uptext></Uptext>
                 </div>

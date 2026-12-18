@@ -5,8 +5,10 @@ import { getRandomInRange } from './functions';
 
 function UptextInner({text}){
 
-    let words = 'Thanks\u00A0for\u00A0visiting.\u00A0Have\u00A0a\u00A0nice\u00A0UX'.split('\u00A0')
-    let letters = 'Thanks\u00A0for\u00A0visiting.\u00A0Have\u00A0a\u00A0nice\u00A0UX'.split('')
+    // let words = 'Thanks\u00A0for\u00A0visiting.\u00A0Have\u00A0a\u00A0nice\u00A0UX'.split('\u00A0')
+    // let letters = 'Thanks\u00A0for\u00A0visiting.\u00A0Have\u00A0a\u00A0nice\u00A0UX'.split('')
+        let words = 'Студия\u00A0аппаратной\u00A0косметологии\u00A0'.split('\u00A0')
+    let letters = 'Студия\u00A0аппаратной\u00A0косметологии\u00A0'.split('')
     const numbers = useRef(new Set)
     // const elements = useMemo(() =>
     // можно сделать так при перерегенерации чтобы запускалось новые анимции
@@ -107,6 +109,7 @@ export const Uptext = React.memo(() => {
                    else {return <span className={`meg ${init.meg}`} style={{'--delay': i * 0.17 + 's'}}>{e}</span>}
                })
             }
+            <div className="studio">Studio</div>
         </div>
 
         <div className={`upTextLeftCont`}>

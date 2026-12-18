@@ -191,12 +191,31 @@
 }
 header {
   display: flex;
+  gap: 2em;
   height: 100%;
   flex-direction: column;
 }
 .navigation_cont {
+  align-self: flex-end;
+  margin-right: 2em;
   margin-top: 2em;
+  display: flex;
+  gap: 1.5em;
+  width: fit-content;
+  text-transform: uppercase;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue";
+  font-weight: 200;
+  color: var(--textColor);
 }
+
+.logo_main{
+  position: absolute;
+  margin-top: 2em;
+  height: 1em;
+  aspect-ratio: 1/1;
+  background: url(./assets/epilation_logo_orig.png) center / cover;
+}
+
   .upSection {
     height: 80vh;
     width: 100vw;
@@ -443,13 +462,13 @@ header {
   }
 
   .blurbg2 {
-    height: 100vh;
+    height: 30vh;
     background: radial-gradient(
-      circle at top,
+      25vh 25vh at top,
       /* rgba(255, 47, 47, 0.571) 0%, */
       #ed426491,
       /* #acbb78, */
-      transparent 30%
+      transparent 100%
     ) no-repeat !important;
     transform-origin: 80vw 20vh;
       /* left: 20vw; */
@@ -473,6 +492,10 @@ header {
     transform: scale(1);
     transition: opacity 1s var(--cubic), transform 1s var(--cubic);
     /* background: linear-gradient(var(--darkMainColor), var(--darkMainColor)) repeat; */
+  }
+
+  .blurBg2 {
+    height: 20vh;
   }
 
   .hideviolet {
@@ -939,9 +962,26 @@ header {
   }
 
   .divH1Cont {
+    position: relative;
     pointer-events: none;
     display: flex;
     border-right: 1px solid var(--textColor);
+  }
+  .studio {
+    font-size: 5.5em;
+    /* font-style: italic; */
+    position: absolute;
+    height: fit-content;
+    width: fit-content;
+    bottom: -10px;
+    right: -0.7em;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue";
+    color: #6b6060;
+    letter-spacing: -2px;
+    /* z-index: -1; */
+    filter: blur(4px);
+    transform: scaleY(1.1) ;
+    font-weight: 200;
   }
 
   .h1ContVideo {
@@ -949,7 +989,7 @@ header {
   }
 
   .meg {
-    font-family: inter;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue";
     text-transform: uppercase;
     color: #6b6060;
     font-size: 9em;
@@ -974,7 +1014,7 @@ header {
 
 
   .upTextLeftCont {
-    width: 32vw;
+    /* width: 32vw; */
     height: fit-content;
     align-self: flex-end;
     /* width: fit-content; */
@@ -988,7 +1028,8 @@ header {
 
   .leftup {
     font-family: inter;
-    font-size: 1.35em;
+    /* font-size: 1.35em; */
+     font-size: 1.2em; 
     font-weight: 300;
     line-height: 1.2;
     color: var(--textColor);
@@ -1041,7 +1082,7 @@ header {
     flex-wrap: wrap;
   }
   .topText::after {
-    content: '*';
+    /* content: '*'; */
   }
 
 
@@ -1193,6 +1234,30 @@ header {
 
     .preloader {
       bottom: 1em;
+    }
+
+    .header_cont { 
+      margin-bottom: 1em;
+    }
+
+    .blurbg2 {
+      background: radial-gradient(
+        22vh 22vh at top,
+        /* rgba(255, 47, 47, 0.571) 0%, */
+        #ed426491,
+        /* #acbb78, */
+        transparent 100%
+      ) no-repeat !important;
+    }
+
+    .studio {
+      right: 0;
+      left: 1.25em;
+    }
+
+    .navigation_cont {
+      margin-right: 0;
+      margin-inline: auto;
     }
 
     .middleCont {
@@ -1440,6 +1505,7 @@ header {
     }
 
     .upTextLeftCont {
+      /* width: 32vw; */
       padding-left: 0.75em;
       padding-right: 0.5em;
       padding-top: 1em;
@@ -1472,6 +1538,7 @@ header {
 
     .leftup {
       font-size: 1em;
+      width: 200vw;
     }
 
     .time, .moscow, .year {
@@ -1629,6 +1696,12 @@ only screen
 
     .year {
       padding-top:  0.1em;
+    }
+
+    .studio {
+      bottom: 5px;
+      font-size: 3.5em;
+   
     }
   }
 
