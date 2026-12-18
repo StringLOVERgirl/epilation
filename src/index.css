@@ -1191,6 +1191,7 @@
 
     .logocont {
       height: 14em;
+      transform: scale(130%);
     }
 
     .copyIphone {
