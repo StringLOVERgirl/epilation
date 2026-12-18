@@ -102,7 +102,7 @@ export const Uptext = React.memo(() => {
     <div className={`upTextCont ${videoState.h1ContOpacity}`}>
         <div className='divH1Cont'>
             {/* {['s','k','y'].map((e,i) => { */}
-            {['m','e','g'].map((e,i) => {
+            {['p','r','o'].map((e,i) => {
                    if (i == 2) {return <span className={`meg g ${init.meg}`} style={{'--delay': i * 0.17 + "s"}}>{e}</span>}
                    else {return <span className={`meg ${init.meg}`} style={{'--delay': i * 0.17 + 's'}}>{e}</span>}
                })
@@ -121,7 +121,7 @@ export const Uptext = React.memo(() => {
                     <div>{'\u00A0'}</div>
                     <div className="moscow">Moscow</div>
                 </div>
-                <div className="year">October 2025</div>
+                {/* <div className="year">October 2025</div> */}
             </div>
         </div>
     </div>
