@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        .cont {
+            display:  grid;
+            place-content: center;
+            height: 100vh;
+        }
+        .innercont::after {
+            content: '©';
+            font-family: raleway;
+            color: #99797999;
+            display: block;
+            transform: translate(5%,-150%);
+            /* height: 60vh; */
+            /* aspect-ratio: 1/1; */
+        }
+
+        .bookcont {
+            width: fit-content;
+            aspect-ratio:  1/1;
+            /* border: solid 1px green; */
+            background: #f1ebff;
+            /* border-radius: 30px; */
+            padding: 3em;
+            position: relative;
+            display: flex;
+            align-items: center;
+            perspective: 514px;
+            /* position: absolute; */
+            justify-content: center;
+            /* border-top-right-radius: 30px; */
+            /* border-bottom-left-radius: 30px; */
+        }
+        .book {
+            height: 17vh;
+            aspect-ratio:  1/1;
+            background:#bf747499;
+            background: #fc202099;
+            /* background: #99797999; */
+            /* position: absolute; */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: raleway;
+            font-size: 1.2em;
+            color: #f1ebff;
+            color: white;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            transform-style: preserve-3d;
+            /* filter: blur(0.1px); */
+            /* border-radius: 30px; */
+            
+        }
+        .bookleft {
+            font-size: 1.1em;
+            /* background: gray; */
+            transform-origin: right;
+            height: 13vh;
+            position: relative;
+            transform: rotateY(-50deg) translateY(-65%) translateX(0%) rotate(35deg) scale(0.9) ;
+            /* border-bottom-left-radius: 20px; */
+            
+            
+
+        }
+        .bookleft::after {
+            content: '';
+            border: solid 1px #99797999 ;
+            width: 100%;
+            display: block;
+            transform-origin: right;
+            position: absolute;
+            height: 98%;
+            /* border-radius: 10px; */
+            transform-origin: left;
+            transform: translateX(99%) rotateY(90deg);
+        }
+        .bookleft::before {
+            content: '';
+            border: solid 1px #99797999 ;
+            width: 100%;
+            display: block;
+            transform-origin: right;
+            position: absolute;
+            height: 98%;
+            /* border-radius: 10px; */
+            transform-origin: left top;
+            transform: translateX(99%) rotateY(-180deg) rotateX(90deg);
+            filter: blur(1px);
+        }
+        .bookright::before {
+            content: '';
+            border: solid 1px #99797999 ;
+            width: 111%;
+            display: block;
+            transform-origin: right;
+            position: absolute;
+            height: 98.5%;
+            transform-origin: left;
+            transform: translateX(94%) rotateY(90deg);
+        }
+        .bookright {
+            /* background: gray; */
+            /* border-top-right-radius: 20px;    */
+            transform-origin: right;
+            transform: rotateY(-40deg) translateY(50%) translateX(-64%) ;
+        }
+        .text {
+            transform: scaleY(1.2);
+        }
+        .element {
+            height: 60%;
+            aspect-ratio: 1/4.5;
+            background: rgb(116, 104, 104);
+            background: #f1ebff;
+            border-radius: 10px;
+            position: absolute;
+        }
+        .element2 {
+            transform: rotate(120deg);
+        }
+        .element3 {
+            transform: rotate(240deg);
+        }
+    </style>
+    <div class="cont">
+        <div class="innercont">
+            <div class="bookcont">
+                <div class="book bookleft">
+                    <!-- <div class="text">eva</div> -->
+                    <div class="element element1"></div>
+                    <div class="element element2"></div>
+                    <div class="element element3"></div>
+                </div>    
+                <div class="book bookright"><div class="text">eva <br> digital</div></div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+            /* --dark: #242323 */
+            --dark: #635e5e 
+        }
+        .cont {
+            display: grid;
+            place-content: center;
+            height: 100vh;
+            background: white;
+        }
+        .white {
+            height: 43vh;
+            border-radius: 15px;
+            aspect-ratio: 1/1;
+            background: #f1f1f1;
+            /* background: #f1f1f1; */
+            position: relative;
+            display: flex;
+        }
+        .greencont {
+            margin: 0.75em;
+            margin-top: auto;
+            margin-left: auto;
+           
+            background: linear-gradient(to bottom, #E1EBEE,#d9dde0);
+            border-radius: 20px;
+            height: 100%;
+            aspect-ratio: 1/1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            /* gap: 0.3em; */
+        }
+
+        .leaf{
+            height: 3em;
+            aspect-ratio: 1/1;
+            /* border: solid; */
+            position: absolute;
+            background-color: rgb(198, 255, 111);;
+            z-index: 2;
+            background: url(./pear.svg) center / contain no-repeat;
+            left: 2.7em;
+            transform: translateY(-1.9em) scale(0.8);
+        }
+        .textcont {
+            display: flex;
+            color: var(--dark);
+            font-size: 3.25em;
+            font-family: raleway;
+        }
+        .text{
+            font-family: raleway;
+            letter-spacing: 0.15em;
+        }
+      .mcont {
+        display: flex;
+        height: 1em;
+        aspect-ratio: 1/1;
+        /* gap: 0.25em; */
+        background: url(./rebrand4icon.png) center / cover;
+      }
+      .left {
+        margin-right: 0.1em;
+      }
+      .v {
+        font-size: 0.5em;
+        /* transform: rotate(15deg); */
+        color: transparent;
+        -webkit-text-stroke: red 1px;
+      }
+        .left, .right {
+            height: 70%;
+            border-radius: 5px;
+            width: 0.075em;
+            background: red;
+            /* transform: rotate(15deg); */
+        }
+        .right {
+            margin-right: 0.25em;
+        }
+     
+        
+    </style>
+    <div class="cont">
+        <div class="white">
+            <div class="greencont">
+               <!-- <div class="leaf"></div> -->
+                <div class="textcont">
+                    <div class="innerCont">
+                        <div class="circle"></div>
+                    <div class="elemenst element1"></div>
+                    <div class="elemenst element2"></div>
+                    <!-- <div class="elemenst element3"></div> -->
+                    <div class="elemenst element1 el2"></div>
+                    <div class="elemenst element2 el2"></div>
+                    <!-- <div class="elemenst element3 el2"></div> -->
+                    </div>
+                  </div>
+                  <div class="text">Miracle</div>
+                </div>
+                
+            </div>
+        </div>
+    </div>
+</body>
+</html>
