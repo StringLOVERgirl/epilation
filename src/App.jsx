@@ -52,19 +52,20 @@ function App() {
           {/* <div className="preloaderline"></div> */}
           {/* <div className="preloadertext">currently developing</div> */}
           <div className={`middleCont ${userAgent.brand}`}>
-            <div className="personal">
-              <span className={`preloadertext ${preloadertext}`}>personal</span>
-            </div>
-            <div className="brand">
+            {/* <div className="personal">
+              <span className={`preloadertext ${preloadertext}`}>privat brand</span>
+            </div> */}
+            {/* <div className="brand">
               <span className={`preloadertext ${preloadertext}`}>brand</span>
-            </div>
+            </div> */}
             <div className="logocont">
                <div className={`logo ${preloadertext}`}></div>
             </div>
         
             {/* <div className="bg"></div> */}
           </div>
-          <div className={`copy ${userAgent.copy}`}>2025© Meg. All rights reserverd. The logo is the property of Meg, any use is prohibited.</div>
+          {/* <div className={`copy ${userAgent.copy}`}>2025© Meg. All rights reserverd. The design is the property of Meg, any use is prohibited.</div> */}
+          <div className={`copy ${userAgent.copy}`}>Инструмент свободы и красоты</div>
         </div>
       {/* </div> */}
       <Up userAgent={userAgent}></Up>

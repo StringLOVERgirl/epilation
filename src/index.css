@@ -12,7 +12,8 @@
 
   .copy {
     position: absolute;
-    right: 0;
+    right: 1em;
+    /* right: 0; */
     padding: 1em;
     font-size: 0.75em;
     padding-top: 1.25em;
@@ -26,24 +27,26 @@
   }
 
   .logocont {
-    height: 6em;
+    height: 22em;
     aspect-ratio: 1.7/1;
     margin-top: 0.75em;
     overflow: hidden;
     position: relative;
-    transform: translateX(-4%);
+    z-index: -1;
+    /* transform: translateX(-4%) ; */
     clip-path: polygon(15% 0, 100% 0%, 85% 100%, 0% 100%);
   }
   .logo {
-    background: url(./assets/v4copy.png) center / auto 75% no-repeat;
+    background: url(./assets/epilation_logo_orig.png) center / auto 75% no-repeat;
     height: 100%;
     /* aspect-ratio: 1.5/1; */
     /* margin-top: 0.5em; */
-    background-color: #eef2f3;
+    /* background-color: #eef2f3; */
     /* border-radius: 10px; */
     transform: translateY(-100%);
     will-change: transform;
     transition: transform 1.1s 0.3s var(--cubic);
+    /* filter: drop-shadow(0 0 10px rgb(188, 185, 126)); */
   }
   .brand {
     /* color: #6b6060; */
@@ -114,7 +117,7 @@
     justify-content: center;
     align-items: center;
     /* background: red; */
-    transform: translateY(-10%);
+    /* transform: translateY(-10%); */
     margin-inline: auto; 
     position: relative;
     /* bottom: 0; */
