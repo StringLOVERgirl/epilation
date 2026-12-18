@@ -1189,6 +1189,10 @@
       transform: translateY(-20%);
     }
 
+    .logocont {
+      height: 14em;
+    }
+
     .copyIphone {
       bottom: 10vh;
     }
