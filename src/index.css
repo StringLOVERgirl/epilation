@@ -200,12 +200,25 @@ header {
   margin-right: 2em;
   margin-top: 2em;
   display: flex;
-  gap: 1.5em;
+  gap: 1em;
   width: fit-content;
   text-transform: uppercase;
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue";
   font-weight: 200;
   color: var(--textColor);
+}
+.nav {
+  padding-inline: 0.4em;
+  padding-block: 1px;
+  border-radius: 35px;
+  border: var(--textColor) solid 1px;
+  transform: translateY(-2px);
+}
+.contact {
+
+  background: var(--textColor);
+  color: whitesmoke;
+  white-space: nowrap;
 }
 
 .logo_main{
@@ -231,7 +244,7 @@ header {
 
     border-top-left-radius: 40px;
     border-top-right-radius: 40px;
-    background: url(./assets/epilation_bg.avif) center / cover ;
+    background: url(./assets/epil2bg.webp) center  / cover ;
     overflow: hidden;
     --onPlayOpacity: 1;
   }
@@ -1271,7 +1284,7 @@ header {
     .copy {
       padding-top: unset;
       padding-bottom: 1.25em;
-      bottom:8vh;
+      bottom: 1vh;
     }
 
     .brandIphone {
@@ -1306,6 +1319,7 @@ header {
     }
 
     .upSection {
+      height: 60vh;
       border-bottom-left-radius: 30px;
       border-bottom-right-radius: 30px;
     }

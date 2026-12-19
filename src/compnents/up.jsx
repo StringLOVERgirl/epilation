@@ -177,7 +177,7 @@ export function Up ({userAgent}) {
                 {/* <div className="logo_main"></div> */}
                 <div className="navigation_cont">
                     <div className="nav services">услуги</div>
-                   <div className="nav price">контакты и запись</div>
+                   <div className="nav contact">контакты и запись</div>
                     <div className="nav price">прайс</div>
 
                 </div>
