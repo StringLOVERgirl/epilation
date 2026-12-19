@@ -200,16 +200,16 @@
 }
 @keyframes slowFloat {
   0%, 100% {
-    transform: scale(0.8) translate(0px, 0px);
+    transform: scaleY(1.1) translate(0px, 0px);
   }
   25% {
-    transform: scale(0.8) translate(4px, -3px);
+    transform: scaleY(1.1) translate(4px, -3px);
   }
   50% {
-    transform: scale(0.8) translate(-3px, -4px);
+    transform: scaleY(1.1) translate(-3px, -4px);
   }
   75% {
-    transform: scale(0.8) translate(-4px, 3px);
+    transform: scaleY(1.1) translate(-4px, 3px);
   }
 }
 .header_cont {
@@ -1027,6 +1027,8 @@ header {
     filter: blur(3px);
     transform: scaleY(1.1) ;
     font-weight: 200;
+    animation: slowFloat 25s ease-in-out infinite;
+    will-change: transform;
   }
 
   .h1ContVideo {
@@ -1123,7 +1125,7 @@ header {
   }
 
   .topText{
-    min-width: 40vw;
+    /* min-width: 40vw; */
     flex-wrap: wrap;
   }
   .topText::after {
@@ -1151,6 +1153,8 @@ header {
     padding-top: 2em;
     display: flex;
     align-items: center;
+    position: relative;
+    right: 0;
   }
 
   .metaLeft {
@@ -1167,6 +1171,7 @@ header {
 
   .time {
     margin-right: 0.25em;
+    background: rgba(255, 255, 255, 0.8);
   }
 
   .langCont {
