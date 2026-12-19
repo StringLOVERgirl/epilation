@@ -54,7 +54,7 @@ function UptextInner({text}){
         {/* <div className="leftup bottomText">Здесь немного из мира моих интересов</div> */}
         <div className={`leftup bottomText ${text}`} style={{display: 'flex'}}>
             {
-             'Лучший\u00A0инструмент\u00A0свободы\u00A0и\u00A0красоты'.split('\u00A0').map((e,i)=><>
+             'Инструмент\u00A0свободы\u00A0и\u00A0красоты'.split('\u00A0').map((e,i)=><>
              <div style={{display: 'flex', whiteSpace: 'nowrap'}} key={i+' alt bottom word'}>{e}</div>
              {'\u00A0'}
              </>)   

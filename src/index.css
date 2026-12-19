@@ -221,6 +221,75 @@
 
   /* padding-block: 10em; */
 }
+.special_cont {
+  position: absolute;
+  z-index: 4;
+  /* background: black; */
+  /* height: 50%; */
+  gap: 1.2em;
+  bottom: 0.5em;
+  right: 0;
+  display: flex;
+  flex-direction: column;
+  padding: 1em;
+  color: var(--textColor);
+  right: 6em;
+  /* border-radius: 25px; */
+  /* border: solid 1px var(--textColor); */
+  /* background: rgba(209, 168, 168, 0.353) */
+  /* border-bottom: 1px solid black; */
+}
+.special_cont::before {
+  content: '';
+  display: block;
+  position: absolute;
+  height: 2.5em;
+  /* transform: scaleX(-1); */
+  aspect-ratio: 1/1;
+  top: 1em;
+  left: -3em;
+  will-change: transform;
+  animation: snow 35s 5s infinite var(--cubic);
+  opacity: 0.7;
+  background: url(./assets/startsnow.svg) center / contain no-repeat ;
+}
+
+.special_top {
+display: flex;
+letter-spacing: -1px;
+}
+
+.special_text {
+  font-size: 1.3em;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue";
+}
+.special_bottom{
+  margin-top: auto;
+  font-size: 0.8em;
+  
+}
+
+.sale, .micro {
+  font-style: italic;
+  transform: scaleY(1.1);
+  letter-spacing: -2px;
+  border-radius: 35px;
+  padding-inline: 0.2em;
+}
+.sale, .micro {
+  /* background: var(--textColor); */
+  /* color: whitesmoke; */
+  border: solid 1px var(--textColor);
+  color: var(--textColor);
+}
+.micro {
+  width: fit-content;
+  letter-spacing: -1px;
+  padding-inline: 0.3em;
+  background: var(--textColor); 
+  color: whitesmoke;
+}
+
 header {
   display: flex;
   gap: 2em;
@@ -245,9 +314,10 @@ header {
   border-radius: 35px;
   border: var(--textColor) solid 1px;
   transform: translateY(-2px);
+  height: fit-content;
 }
-.contact {
-
+.go {
+  font-size: 1.2em;
   background: var(--textColor);
   color: whitesmoke;
   white-space: nowrap;
@@ -1287,6 +1357,9 @@ header {
     }
     .decorlogo{
 display: none;
+    }
+    .special_cont {
+      display: none;
     }
 
     .preloaderCont {

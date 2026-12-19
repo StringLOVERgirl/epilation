@@ -168,6 +168,18 @@ export function Up ({userAgent}) {
                     <div className="decorlogo"></div>
 
         <div className="header_cont">
+            <div className="special_cont">
+                <div className="special_text special_top">
+                    <div className="sale">&nbsp;-30%&nbsp;</div>
+                    <div className="">&nbsp;</div>
+                    <div className="sale_text">от первого чека</div>
+                </div>
+                <div className="special_text special_bottom">
+                    <div className="micro">+1&nbsp;&nbsp;микрозона</div>
+                    <div className="free">бесплатно</div>
+                </div>
+                
+            </div>
             <header>
                 <div 
                       className={`blurBg ${videoState.blurBg}`} 
@@ -178,8 +190,10 @@ export function Up ({userAgent}) {
                 </div>
                 {/* <div className="logo_main"></div> */}
                 <div className="navigation_cont">
+                    <div className="nav go">запись</div>
+                    <div className="nav contact">контакты</div>
                     <div className="nav services">услуги</div>
-                   <div className="nav contact">контакты и запись</div>
+                   
                     <div className="nav price">прайс</div>
 
                 </div>
