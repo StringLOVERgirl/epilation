@@ -7,8 +7,8 @@ function UptextInner({text}){
 
     // let words = 'Thanks\u00A0for\u00A0visiting.\u00A0Have\u00A0a\u00A0nice\u00A0UX'.split('\u00A0')
     // let letters = 'Thanks\u00A0for\u00A0visiting.\u00A0Have\u00A0a\u00A0nice\u00A0UX'.split('')
-        let words = 'Студия\u00A0аппаратной\u00A0косметологии\u00A0'.split('\u00A0')
-    let letters = 'Студия\u00A0аппаратной\u00A0косметологии\u00A0'.split('')
+        let words = 'Студия\u00A0аппаратной\u00A0эпиляции\u00A0'.split('\u00A0')
+    let letters = 'Студия\u00A0аппаратной\u00A0эпиляции\u00A0'.split('')
     const numbers = useRef(new Set)
     // const elements = useMemo(() =>
     // можно сделать так при перерегенерации чтобы запускалось новые анимции
@@ -54,7 +54,7 @@ function UptextInner({text}){
         {/* <div className="leftup bottomText">Здесь немного из мира моих интересов</div> */}
         <div className={`leftup bottomText ${text}`} style={{display: 'flex'}}>
             {
-             'Here\'re\u00A0some\u00A0things\u00A0about\u00A0me.'.split('\u00A0').map((e,i)=><>
+             'Лучший\u00A0инструмент\u00A0свободы\u00A0и\u00A0красоты'.split('\u00A0').map((e,i)=><>
              <div style={{display: 'flex', whiteSpace: 'nowrap'}} key={i+' alt bottom word'}>{e}</div>
              {'\u00A0'}
              </>)   

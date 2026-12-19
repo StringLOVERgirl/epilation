@@ -65,7 +65,7 @@ function App() {
             {/* <div className="bg"></div> */}
           </div>
           {/* <div className={`copy ${userAgent.copy}`}>2025© Meg. All rights reserverd. The design is the property of Meg, any use is prohibited.</div> */}
-          <div className={`copy ${userAgent.copy}`}>Инструмент свободы и красоты</div>
+          <div className={`copy ${userAgent.copy}`}>Студия аппаратной эпиляции</div>
         </div>
       {/* </div> */}
       <Up userAgent={userAgent}></Up>

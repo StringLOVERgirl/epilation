@@ -165,6 +165,8 @@ export function Up ({userAgent}) {
 
     return (
     <div className={videoState.mainOf} ref={mainCont}>
+                    <div className="decorlogo"></div>
+
         <div className="header_cont">
             <header>
                 <div 
