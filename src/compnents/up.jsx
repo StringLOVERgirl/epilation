@@ -276,7 +276,7 @@ export function Up ({userAgent}) {
             </div>
         </section>
         
-        <VideoPanel userAgent={userAgent} fullScreen={fullScreen} videoBg={videoBg}></VideoPanel>
+        {/* <VideoPanel userAgent={userAgent} fullScreen={fullScreen} videoBg={videoBg}></VideoPanel> */}
         
         <section className="middleSection">
             {/* <div className="creditsCont">
@@ -287,5 +287,33 @@ export function Up ({userAgent}) {
             </div> */}
             {/* <div className="middleBg" ref={middleSection}></div> */}
         </section>
+        <footer>
+            <div className="footer_gradient"></div>
+            <div className="footer_bg"></div>
+            <div className="home">
+                <div className="home_text">home</div>
+            </div>
+            <div className="zapi_cont">
+                    <div className="window">
+                        <div className="zapis_">Записаться</div>
+                    </div>
+                    <div className="tg_btn">
+                            <div className="tg">TG</div>
+                    </div>
+            </div>
+            <div className="ft_text_cont">
+                
+                <div className="ft_text_left">
+                    <div className="ft_top">ваш комфорт на первом месте</div>
+                    <div className="ft_middle">Самый желаемый комплимент для нас - видеть вас снова!</div>
+                    <div className="ft_bottom">уважаем ваш код идентичности</div>
+                </div>
+                <div className="ft_text_right">
+                    <div className="ft_left_top">сделай шаг</div>
+                    <div className="ft_left_bottom"></div>
+                </div>
+            </div>
+            <div className="copy copy_ftr">© 2026 PRO Studio. Design by Meg. All rights reserved.</div>
+        </footer>
     </div>)
 }

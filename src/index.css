@@ -1080,6 +1080,7 @@ header {
     position: relative;
     pointer-events: none;
     display: flex;
+    transform: translateY(-2px);
     border-right: 1px solid var(--textColor);
   }
   .studio {
@@ -1348,6 +1349,197 @@ header {
     font-size: 1.2em;
     text-align: center;
     padding-bottom: 0.15em;
+  }
+
+  footer {
+    height: 80vh;
+    background: url(./assets/layer-5-blurred.png) center / cover;
+    background-color: #312e2e;
+    position: relative;
+    overflow: hidden;
+    color: #b9b9b9;
+    border-top: solid 1px #312e2e;
+    border-top-right-radius: 35px;
+    border-top-left-radius: 35px;
+  }
+  .footer_gradient {
+    height: 100%;
+    /* width: fit-content; */
+    background: 
+      #312e2e ;
+display: none;
+  }
+  .ft_text_cont {
+    position: absolute;
+    height: fit-content;
+    /* background: red; */
+    /* border: solid 1px red; */
+    bottom: 0;
+      width: fit-content;
+      display: flex;
+      flex-direction: column;
+      gap: 5em;
+    padding: 1em;
+    /* color: #b9b9b9; */
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue";
+  }
+  .ft_top, .ft_bottom {
+    font-size: 0.8em;
+    letter-spacing: -1px;
+    /* text-transform: uppercase; */
+  }
+  .ft_text_right {
+    display: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 0.1em;
+    opacity: 0;
+    width: fit-content;
+    margin-left: 40%;
+  }
+  .ft_left_top {
+    font-size: 0.8em;
+  }
+  .ft_left_bottom {
+    height: 9vh;
+    width: 1px;
+    background: #b9b9b998;
+  }
+  .ft_middle {
+    font-size: 2em;
+    letter-spacing: -1px;
+  }
+  .footer_bg{
+    position: absolute;
+    height: 40%;
+    width: 50%;
+    right: -7em;
+    bottom: 2em;
+    transform:  scale(1.4);
+    opacity: 0.4;
+    /* border: solid; */
+    /* filter: drop-shadow(0 0 10px gold); */
+/* background: url(./assets/epilation_logo_reblur.png) center / 50% no-repeat; */
+  }
+  .zapi_cont {
+    position: absolute;
+    left: 1em;
+top: 15%;
+display: flex;
+gap: 0.3em;
+align-items: center;
+/* border-radius: 35px;
+padding-inline: 0.4em;
+background: white; */
+/* color: var(--textColor); */
+  }
+  .zapi_cont::after {
+    content: '';
+    right: 0;
+    /* position: absolute; */
+    margin-top: auto;
+    transform: translateY(-3px);
+    display: block;
+    height: 1px;
+    width: 70vw;
+    background: #b9b9b998;
+  }
+  .zapis_::after {
+    content: '';
+    display: block;
+    height: 1em;
+    margin-left: auto;
+    aspect-ratio: 1/1;
+    background: rgba(164, 164, 164, 0.866);
+    /* bottom: 0; */
+    margin-left: 0.2em;
+    transform: translateY(3px);
+    /* align-self: baseline; */
+    /* top: 3px; */
+    /* position: absolute; */
+    background: url(./assets/noun-arrow-black.svg) center / contain no-repeat;
+
+    /* animation: blink-sharp 2s steps(1) infinite; */
+  }
+  @keyframes blink-sharp {
+    0%, 49% {
+      opacity: 1;
+    }
+    50%, 100% {
+      opacity: 0;
+    }
+  }
+.window {
+  width: 15vw;
+  height: 2.5em;
+  border-radius: 5px;
+  background: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-left: 0.5em;
+}
+.home {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  top: 0.7em;
+  padding: 0.2em;
+  border-radius: 5px;
+  display: grid;
+  place-content: center;
+  background: #494242;
+}
+.home_text {
+font-size: 0.8em;
+color: #acabab;
+text-transform: uppercase;
+}
+.zapis_ {
+  /* color: #b7adad; */
+  /* height: 1.1em;
+  aspect-ratio: 1/1; */
+  display: flex;
+  color: rgb(49, 48, 48);
+  /* background: url(./assets/noun-arrow-black.svg) center / contain no-repeat; */
+  position: relative;
+}
+.tg_btn {
+  border-radius: 5px;
+  background: rgb(0 0 0 / 59%);
+  height: 2.5em;
+  display: grid;
+  place-content: center;
+  padding: 0.1em;
+  padding-inline: 0.8em;
+}
+    .zapi_cont::before {
+      /* content: ''; */
+      display: block;
+      align-items: baseline;
+      position: absolute;
+      bottom: -2em;
+      left: -3em;
+      height: 2em;
+      aspect-ratio: 1/1;
+      background: url(./assets/noun-arrow-white.svg) center / contain no-repeat;
+    }
+
+  .bot {
+    padding: 0.2em;
+    font-size: 0.8em;
+    border-radius: 35px;
+    text-transform: uppercase;
+    display: flex;
+    align-items: baseline;
+    /* border: solid 1px #b9b9b9; */
+    /* line-height: 0; */
+  }
+
+  .copy_ftr {
+    bottom: 1em;
   }
 
   @media (max-width: 600px) {
@@ -1874,7 +2066,7 @@ only screen
     }
 
     .meg {
-      font-size: 17em;
+      font-size: 10em;
     }
 
     .leftup {
