@@ -276,10 +276,12 @@
 }
 .minus {
   border-radius: 35px;
+  line-height: 1;
   padding-inline: 0.2em;
   /* font-style: italic; */
   transform: translateY(-1px);
   border: solid 1px rgb(82, 78, 78);
+  transform: translateY(1px);
 }
 
 .sale, .micro {
