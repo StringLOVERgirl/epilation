@@ -170,13 +170,13 @@ export function Up ({userAgent}) {
         <div className="header_cont">
             <div className="special_cont">
                 <div className="special_text special_top">
-                    <div className="sale">&nbsp;-30%&nbsp;</div>
+                    <div className="sale">при первом визите</div><div className="minus">минус&nbsp;&nbsp;30%</div>
                     <div className="">&nbsp;</div>
-                    <div className="sale_text">от первого чека</div>
+                    <div className="sale_text">от чека</div>
                 </div>
                 <div className="special_text special_bottom">
-                    <div className="micro">+1&nbsp;&nbsp;микрозона</div>
-                    <div className="free">бесплатно</div>
+                    <div className="micro">и одна&nbsp;микрозона</div>
+                    <div className="free">в подарок</div>
                 </div>
                 
             </div>
@@ -290,17 +290,48 @@ export function Up ({userAgent}) {
         <footer>
             <div className="footer_gradient"></div>
             <div className="footer_bg"></div>
+
             <div className="home">
-                <div className="home_text">home</div>
+                <div className="home_text">вверх</div>
             </div>
-            <div className="zapi_cont">
+            <div className="footer_alt">
+                <div className="zapi_cont">
+                    <div className="window">
+                        <div className="zapis_">Записаться</div>
+                    </div>
+                    <div className="tg_btn">
+                            <div className="tg">TG</div>
+                    </div>     
+                </div>
+                <div className="ftr_right_column">
+            
+                       <div className="ftr_column column_main">Индивидуальный подход</div>
+                       <div className="ftr_column column_bottom">Деликатный сервис</div>
+                      <div className="ftr_column column_moscow">Москва</div>
+                      <div className="ft_text_right2">
+                          {/* <div className="ft_left_bottom"></div> */}
+                          <div className="ft_left_top">сделай шаг</div>
+                          <div className="ft_left_bottom"></div>
+                     </div>
+                </div>
+                
+            </div>
+            {/* <div className="zapi_cont">
                     <div className="window">
                         <div className="zapis_">Записаться</div>
                     </div>
                     <div className="tg_btn">
                             <div className="tg">TG</div>
                     </div>
-            </div>
+            </div> */}
+            {/* <div className="ftr_right_column">
+            
+                <div className="ftr_column column_main">Индивидуальный подход</div>
+                <div className="ftr_column column_bottom">Деликатный сервис</div>
+                <div className="ftr_column column_moscow">Москва</div>
+            
+            </div> */}
+            <div className="footer_pro">PRO Studio</div>
             <div className="ft_text_cont">
                 
                 <div className="ft_text_left">
