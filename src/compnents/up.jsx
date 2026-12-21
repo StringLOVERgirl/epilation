@@ -162,6 +162,8 @@ export function Up ({userAgent}) {
 
     },[playStatus])
 
+    let width = window.innerWidth
+
 
     return (
     <div className={videoState.mainOf} ref={mainCont}>
@@ -310,7 +312,7 @@ export function Up ({userAgent}) {
                       <div className="ftr_column column_moscow">Москва</div>
                       <div className="ft_text_right2">
                           {/* <div className="ft_left_bottom"></div> */}
-                          <div className="ft_left_top">сделай шаг</div>
+                          <div className="ft_left_top">сделай шаг{width}</div>
                           <div className="ft_left_bottom"></div>
                      </div>
                 </div>
