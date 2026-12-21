@@ -244,11 +244,11 @@
   content: '';
   display: block;
   position: absolute;
-  height: 2.5em;
+  height: 2em;
   /* transform: scaleX(-1); */
   aspect-ratio: 1/1;
-  top: 1em;
-  left: -3em;
+  top: 1.5em;
+  left: -1.5em;
   will-change: transform;
   animation: snow 35s 5s infinite var(--cubic);
   opacity: 0.7;
@@ -1398,7 +1398,7 @@ header {
      right: 0em;
      letter-spacing: -1px;
      /* gap: 1em; */
-     top: 10.5em;
+     top: 25vh;
      font-size: 0.9em;
   }
   .ftr_column {
@@ -1406,16 +1406,20 @@ header {
   }
   .column_main {
     font-size: 1.7em;
+    margin-right: 1em;
   }
   .column_bottom { 
     font-size: 1em;
     /* margin-left: auto; */
     margin-bottom: 2em;
+    margin-left: 1em;
   }
   .column_moscow { 
     /* left: 1.4em; */
     position: relative;
+    display: none;
     margin-bottom: 1em;
+    margin-left: 1em;
   }
  
   .ftr_column::before {
