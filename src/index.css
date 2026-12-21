@@ -275,13 +275,25 @@
     letter-spacing: -1px;
 }
 .minus {
-  border-radius: 35px;
-  line-height: 1;
+  
   padding-inline: 0.2em;
   /* font-style: italic; */
-  transform: translateY(-1px);
-  border: solid 1px rgb(82, 78, 78);
-  transform: translateY(1px);
+  /* transform: translateY(-1px); */
+  /* border: solid 1px rgb(82, 78, 78); */
+  /* transform: translateY(1px); */
+  position: relative;
+}
+.minus::after {
+  content: '';
+  width: 100%;
+  display: block;
+   border: solid 1px rgb(82, 78, 78);
+   height: 100%;
+   position: absolute;
+   top: 50%;
+   left: 50%;
+   transform: translate(-50%, -43%);
+   border-radius: 35px;
 }
 
 .sale, .micro {
