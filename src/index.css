@@ -1669,7 +1669,7 @@ display: none;
     }
 
     .preloaderCont {
-      height: 100svh;
+      height: 100dvh;
     }
 
     .header_cont { 
@@ -1991,7 +1991,7 @@ display: none;
       padding-inline: 1em;
     }
     .ft_text_cont {
-      bottom: 12em;
+      bottom: 14em;
     }
     .ft_text_right2 {
       margin-top: 1em;
