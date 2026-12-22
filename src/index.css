@@ -2018,6 +2018,9 @@ display: none;
     .copy_ftr {
       backdrop-filter: blur(3px);
     }
+    .ft_top, .ft_bottom {
+      display: none;
+    }
   }
 
   @media only screen 
