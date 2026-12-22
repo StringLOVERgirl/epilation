@@ -266,6 +266,7 @@
   font-size: 1.5em;
   letter-spacing: -1px;
   color: rgb(82, 78, 78);
+  color: rgb(82 78 78 / 92%);
   }
 .special_bottom{
   margin-top: auto;
@@ -307,6 +308,9 @@
   /* color: whitesmoke; */
   /* border: solid 1px var(--textColor); */
   color: rgb(82, 78, 78);
+}
+.sale {
+  color: rgb(82 78 78 / 93%)
 }
 .micro {
   width: fit-content;
@@ -1981,6 +1985,38 @@ display: none;
 
     .creditsRL {
       animation: creditsRL 170s linear infinite;
+    }
+    .window {
+      width: auto;
+      padding-inline: 1em;
+    }
+    .ft_text_cont {
+      bottom: 12em;
+    }
+    .ft_text_right2 {
+      margin-top: 1em;
+    }
+    .ft_left_bottom {
+      display: none;
+    }
+    .column_main, .column_bottom {
+      display: none;
+    }
+    .ft_text_right {
+      display: none;
+
+    }
+    .ft_middle { 
+      font-size: 1.3em;
+    }
+    .footer_pro {
+      font-size: 7em;
+      right: auto;
+      line-height: 0.7;
+      left: -12px;
+    }
+    .copy_ftr {
+      backdrop-filter: blur(3px);
     }
   }
 
