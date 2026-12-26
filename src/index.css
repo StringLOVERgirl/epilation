@@ -352,6 +352,9 @@ header {
   font-weight: 200;
   color: var(--textColor);
 }
+.moblie_navigation{
+  display: none;
+}
 .nav {
   padding-inline: 0.4em;
   padding-block: 1px;
@@ -1713,7 +1716,18 @@ display: none;
     .special_cont {
       display: none;
     }
-
+    .moblie_navigation{
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 1em;
+    }
+    .base_nav { 
+      display: none;
+    }
+    .go {
+      text-align: center;
+    }
     .preloaderCont {
       height: 100dvh;
     }
@@ -1740,6 +1754,10 @@ display: none;
     .navigation_cont {
       align-self: center;
     margin-inline: auto;
+
+    flex-direction: column;
+    gap: 0.7em;
+    margin-top: 1em;
     }
 
     .middleCont {

@@ -194,10 +194,16 @@ export function Up ({userAgent, isLoaded}) {
                 {/* <div className="logo_main"></div> */}
                 <div className="navigation_cont">
                     <div className="nav go">запись</div>
-                    <div className="nav contact">контакты</div>
-                    <div className="nav services">услуги</div>
+                    <div className="moblie_navigation">
+                        <div className="nav contact">контакты</div>
+                        <div className="nav services">услуги</div>
+                       
+                        <div className="nav price">прайс</div>
+                    </div>
+                    <div className="nav base_nav contact">контакты</div>
+                    <div className="nav base_nav services">услуги</div>
                    
-                    <div className="nav price">прайс</div>
+                    <div className="nav base_nav price">прайс</div>
 
                 </div>
                 <div className="text_cont">
