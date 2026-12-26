@@ -1144,6 +1144,8 @@ header {
     font-weight: 200;
     animation: slowFloat 25s ease-in-out infinite;
     will-change: transform;
+
+    display: none;
   }
 
   .h1ContVideo {
@@ -1168,10 +1170,13 @@ header {
   }
 
   .g::after {
-    content: "©";
+    /* content: "©"; */
+    content: "Studio";
+    text-transform: none;
     font-size: 0.15em;
     display: block;
-    transform: translateX(-0.5em);
+    font-weight: 300;
+    transform: translateX(-0.5em) translateY(10%);
   }
 
 
