@@ -288,6 +288,7 @@ export function Up ({userAgent, isLoaded}) {
                     <CreditsRL></CreditsRL>
                 </div>
             </div> */}
+            <div className="middle_content">блоки информации которые добавит разработчик</div>
             {/* <div className="middleBg" ref={middleSection}></div> */}
         </section>
        <Footer></Footer>

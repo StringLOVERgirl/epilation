@@ -1324,7 +1324,13 @@ header {
     overflow: hidden;
     display: flex;
     justify-content: center;
+    align-items: center;
   }
+
+  .middle_content{
+    font-weight: 200;
+  }
+
 
   .middleBg {
     height: 120lvh;
