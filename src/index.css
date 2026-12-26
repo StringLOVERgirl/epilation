@@ -11,7 +11,7 @@
   }
 
   html,body { 
-
+    scroll-behavior: smooth;
       overflow-x: clip;
 
     
@@ -276,7 +276,7 @@
     letter-spacing: -1px;
 }
 .minus {
-  
+  letter-spacing: -1px;
   padding-inline: 0.2em;
   /* font-style: italic; */
   /* transform: translateY(-1px); */
@@ -1245,10 +1245,7 @@ header {
     transition: clip-path 1.5s var(--cubic), filter 1.5s var(--cubic)
   }
 
-  .showText {
-    transform: unset;
-    filter: unset;
-  }
+  
 
   .leftTextBottom {
     padding-top: 2em;
@@ -1418,6 +1415,11 @@ header {
      /* gap: 1em; */
      top: 25vh;
      font-size: 0.9em;
+
+     transform: translateY(25%);
+    filter: blur(5px);
+    opacity: 0;
+    transition:  transform 1.5s cubic-bezier(0.0, 0.0, 0.1, 0.9), filter 1.3s var(--cubic), opacity 1.3s
   }
   .ftr_column {
     position: relative;
@@ -1484,6 +1486,19 @@ display: none;
     padding: 1em;
     /* color: #b9b9b9; */
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue";
+  }
+  .ft_text_left {
+    transform: translateY(25%);
+    filter: blur(5px);
+    opacity: 0;
+    transition:  transform 1.5s cubic-bezier(0.0, 0.0, 0.1, 0.9), filter 1.3s var(--cubic), opacity 1.3s;
+    transition-delay: 0.2s;
+
+  }
+  .showText {
+    transform: unset;
+    filter: unset;
+    opacity: 1;
   }
   .ft_top, .ft_bottom {
     font-size: 0.8em;
@@ -1597,6 +1612,7 @@ background: white; */
 .home {
   position: absolute;
   left: 50%;
+  z-index: 2;
   transform: translateX(-50%);
   top: 0.7em;
   padding: 0.2em;
@@ -1604,11 +1620,15 @@ background: white; */
   display: grid;
   place-content: center;
   background: #494242;
+
 }
 .home_text {
 font-size: 0.8em;
 color: #acabab;
 text-transform: uppercase;
+
+text-decoration: none;
+
 }
 .zapis_ {
   /* color: #b7adad; */
