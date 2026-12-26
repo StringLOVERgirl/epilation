@@ -8,12 +8,34 @@ function App() {
   let [preloadertext, settext] = useState('')
   let [userAgent, setuseragent] = useState({bottompanel: '', preloader: '', copy: '', brand: ''})
 
-  useEffect(()=>{
-    setTimeout(()=>{setpreloader('hidepreloader')}, 3000)
-    setTimeout(()=>{settext('showPreloaderText')}, 100)
-    // setTimeout(()=>{settext('hideprtext')}, 2800)
+  let [count, setCount] = useState(0)
+  const [isLoaded, setIsLoaded] = useState(false);
 
+
+  useEffect(()=>{
+    // setTimeout(()=>{setpreloader('hidepreloader')}, 3000)
+    // setTimeout(()=>{settext('showPreloaderText')}, 100)
+    // первые 2 были
+    // setTimeout(()=>{settext('hideprtext')}, 2800)
     // useEffect(() => {
+        const timer = setInterval(()=>{
+          let step = Math.floor(Math.random() * (19 - 7 + 1)) + 7
+          setCount(prev => {
+            const nextCount = prev + step;
+    
+            // 2. Проверяем: если стало 99 или больше — ставим 99 и останавливаем таймер
+            if (nextCount >= 99) {
+              clearInterval(timer);
+              setpreloader('hidepreloader')
+              setIsLoaded(true)
+              return 99;
+            }
+    
+            // 3. Иначе обновляем на экране новое значение
+            return nextCount;
+          });
+        },150)
+
         const ua = navigator.userAgent;
         const isIphone = /iPhone/.test(ua);
         const safari = /^((?!chrome|android).)*safari/i.test(ua)
@@ -42,6 +64,7 @@ function App() {
         // setuseragent(_=>({iphone: isIphone, edge: isEdge}))
         // setTimeout(()=> console.log(userAgent), 2000)
     // },[])
+       return () => clearInterval(timer)
   },[])
 
   return (
@@ -64,11 +87,16 @@ function App() {
         
             {/* <div className="bg"></div> */}
           </div>
+          <div className="preloader_precent_cont">
+            <div className="preloader_prexent">
+              {count}%
+            </div>
+          </div>
           {/* <div className={`copy ${userAgent.copy}`}>2025© Meg. All rights reserverd. The design is the property of Meg, any use is prohibited.</div> */}
-          <div className={`copy ${userAgent.copy}`}>Студия аппаратной эпиляции</div>
+          {/* <div className={`copy ${userAgent.copy}`}>Студия аппаратной эпиляции</div> */}
         </div>
       {/* </div> */}
-      <Up userAgent={userAgent}></Up>
+      <Up userAgent={userAgent} isLoaded={isLoaded}></Up>
     </div>
   )
 }

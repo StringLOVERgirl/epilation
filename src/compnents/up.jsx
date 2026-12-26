@@ -37,7 +37,7 @@ function CreditsRL() {
 }
 
 
-export function Up ({userAgent}) {
+export function Up ({userAgent, isLoaded}) {
 
     useEffect(()=> {
        setTimeout(() => {
@@ -201,7 +201,7 @@ export function Up ({userAgent}) {
 
                 </div>
                 <div className="text_cont">
-                <Uptext></Uptext>
+                <Uptext isLoaded={isLoaded}></Uptext>
                 </div>
             </header>
         </div>

@@ -3,7 +3,7 @@ import { useSelector } from 'react-redux';
 import { getRandomInRange } from './functions';
 
 
-function UptextInner({text}){
+function UptextInner({isLoaded}){
 
     // let words = 'Thanks\u00A0for\u00A0visiting.\u00A0Have\u00A0a\u00A0nice\u00A0UX'.split('\u00A0')
     // let letters = 'Thanks\u00A0for\u00A0visiting.\u00A0Have\u00A0a\u00A0nice\u00A0UX'.split('')
@@ -47,12 +47,12 @@ function UptextInner({text}){
         <>
          {/* <div className="leftup topText">Thank you for visiting</div> */}
         {/* <div className="leftup bottomText">Our best solutions for your personal brand</div> */}
-        <div className={`leftup topText ${text}`} style={{display: 'flex'}}>
+        <div className={`leftup topText ${isLoaded?'showText':''}`} style={{display: 'flex'}}>
            {elements.current}
         </div>
         {/* <div className="leftup topText">Спасибо, что решила (или решил) заглянуть </div> */}
         {/* <div className="leftup bottomText">Здесь немного из мира моих интересов</div> */}
-        <div className={`leftup bottomText ${text}`} style={{display: 'flex'}}>
+        <div className={`leftup bottomText ${isLoaded?'showText':''}`} style={{display: 'flex'}}>
             {
              'Инструмент\u00A0свободы\u00A0и\u00A0красоты'.split('\u00A0').map((e,i)=><>
              <div style={{display: 'flex', whiteSpace: 'nowrap'}} key={i+' alt bottom word'}>{e}</div>
@@ -64,7 +64,7 @@ function UptextInner({text}){
     )
 }
 
-export const Uptext = React.memo(() => {
+export const Uptext = React.memo(({ isLoaded }) => {
 
     const [init, setinit ]= useState({meg: null, text: ''})
     const leftTextTop = useRef(null) 
@@ -85,11 +85,7 @@ export const Uptext = React.memo(() => {
     const interval = useRef(null)
 
     useEffect(() => {
-       setTimeout(()=>{
-            // setMeg('showMeg')
-            setinit({meg: 'showMeg', text: 'showText'})
-            // isText('showText')
-        }, 3200)
+   
 
         interval.current = setInterval(() => setTime(new Date().toLocaleTimeString('ru-RU', options)), 1000);
 
@@ -101,12 +97,12 @@ export const Uptext = React.memo(() => {
 
     return(
 
-    <div className={`upTextCont ${videoState.h1ContOpacity}`}>
+    <div className={`upTextCont `}>
         <div className='divH1Cont'>
             {/* {['s','k','y'].map((e,i) => { */}
             {['p','r','o'].map((e,i) => {
-                   if (i == 2) {return <span className={`meg g ${init.meg}`} style={{'--delay': i * 0.17 + "s"}}>{e}</span>}
-                   else {return <span className={`meg ${init.meg}`} style={{'--delay': i * 0.17 + 's'}}>{e}</span>}
+                   if (i == 2) {return <span className={`meg g ${isLoaded?'showMeg':''}`} style={{'--delay': i * 0.17 + 0.3 + "s"}}>{e}</span>}
+                   else {return <span className={`meg ${isLoaded?'showMeg':''}`} style={{'--delay': i * 0.17 + 0.3 + 's'}}>{e}</span>}
                })
             }
             <div className="studio">Studio</div>
@@ -115,7 +111,7 @@ export const Uptext = React.memo(() => {
         <div className={`upTextLeftCont`}>
             <div className={`leftTextTop `} ref={leftTextTop}>
                {/* <UptextInner></UptextInner> */}
-               <UptextInner text={init.text}></UptextInner>
+               <UptextInner isLoaded={isLoaded}></UptextInner>
             </div>
 
             <div className="leftTextBottom">

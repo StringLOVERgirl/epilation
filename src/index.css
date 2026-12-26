@@ -104,8 +104,9 @@
   .preloaderCont {
     height: 100vh;
     width: 100vw;
-    /* background: white; */
-    background: #eef2f3;
+    background: white;
+    /* background: #eef2f3; */
+    
     position: fixed;
     z-index: 6;
      display: flex;
@@ -113,6 +114,16 @@
     align-items: center; */
     clip-path: inset(0 0 0 0);
     transition: clip-path 1s var(--cubic);
+  }
+
+  .preloader_precent_cont{
+    position: absolute;
+    bottom: 0;
+    padding: 0.2em;
+
+    font-size: 6em;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue"; 
+    font-weight: 200;
   }
 
   .middleCont {
@@ -128,6 +139,9 @@
     margin-inline: auto; 
     position: relative;
     /* bottom: 0; */
+
+    display: none;
+    /* контейнер для лого прелоадера; выкат в апп по таймеру */
   }
 
   .personal, .brand {
@@ -1185,7 +1199,8 @@ header {
     overflow: hidden;
     transform: translateY(100%);
     filter: blur(5px);
-    transition:  transform 1.7s cubic-bezier(0.0, 0.0, 0.1, 0.9), filter 1.5s var(--cubic)
+    transition:  transform 1.7s cubic-bezier(0.0, 0.0, 0.1, 0.9), filter 1.5s var(--cubic);
+    transition-delay: 0.5s;
 
   }
 
