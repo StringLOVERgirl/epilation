@@ -20,7 +20,7 @@ export function useInView(threshold = 0.2) {
     if (ref.current) observer.observe(ref.current);
     // элемент передается в метод обзерве
     return () => observer.disconnect();
-  }, [threshold]);
+  }, []);
 
   return [ref, isInView];
 }
