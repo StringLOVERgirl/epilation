@@ -1718,6 +1718,10 @@ display: none;
       height: 100dvh;
     }
 
+    .preloader_precent_cont{
+      font-weight: 100;
+    }
+
     .header_cont { 
       margin-bottom: 1em;
     }
@@ -1950,6 +1954,10 @@ display: none;
 
     .insp {
       height: 6vh;
+    }
+
+    .middle_content {
+      text-align: center;
     }
 
     /* new */
