@@ -10,6 +10,8 @@ import { Uptext } from "./upText"
 import { stop, full, unfull } from './storage'
 import { use } from "react"
 import { Footer } from "./footer"
+import { Navigation } from "./navigation"
+import { Game } from "./game"
 
 
 
@@ -41,7 +43,7 @@ export function Up ({userAgent, isLoaded}) {
 
     useEffect(()=> {
        setTimeout(() => {
-           window.scrollTo(0,0)
+        //    window.scrollTo(0,0)
        }, 3000)
     }, [])
 
@@ -172,17 +174,20 @@ export function Up ({userAgent, isLoaded}) {
 
         <div className="header_cont">
             <div className="special_cont">
-                <div className="special_text special_top">
-                    <div className="sale">при первом визите</div><div className="minus">минус&nbsp;&nbsp;30%</div>
-                    <div className="">&nbsp;</div>
-                    <div className="sale_text">от чека</div>
+                    <div className="special_text special_top">
+                        <div className="sale">при первом визите</div><div className="minus">минус&nbsp;&nbsp;30%</div>
+                        <div className="">&nbsp;</div>
+                        <div className="sale_text">от чека</div>
+                    </div>
+                    <div className="special_text special_bottom">
+                        <div className="micro">и одна&nbsp;микрозона</div>
+                        <div className="free">в подарок</div>
+                    </div>
+                    <div className="game_offer">
+                        <div className="secret_anouns">секретный промокод</div>
+                        &nbsp;спрятан в игре
+                    </div>
                 </div>
-                <div className="special_text special_bottom">
-                    <div className="micro">и одна&nbsp;микрозона</div>
-                    <div className="free">в подарок</div>
-                </div>
-                
-            </div>
             <header id="up">
                 <div 
                       className={`blurBg ${videoState.blurBg}`} 
@@ -192,14 +197,7 @@ export function Up ({userAgent, isLoaded}) {
                          <div className="maskBg blurbg2"></div>
                 </div>
                 {/* <div className="logo_main"></div> */}
-                <div className="navigation_cont">
-                    <div className="nav go">запись</div>
-                    <div className="nav contact">контакты</div>
-                    <div className="nav services">услуги</div>
-                   
-                    <div className="nav price">прайс</div>
-
-                </div>
+                <Navigation></Navigation>
                 <div className="text_cont">
                 <Uptext isLoaded={isLoaded}></Uptext>
                 </div>
@@ -281,6 +279,18 @@ export function Up ({userAgent, isLoaded}) {
         
         {/* <VideoPanel userAgent={userAgent} fullScreen={fullScreen} videoBg={videoBg}></VideoPanel> */}
         
+        <section className="middleSection">
+            {/* <div className="creditsCont">
+                <div className="creditsRL">
+                    <CreditsRL></CreditsRL>
+                    <CreditsRL></CreditsRL>
+                </div>
+            </div> */}
+            <div className="middle_content">блоки информации которые добавит разработчик</div>
+            {/* <div className="middleBg" ref={middleSection}></div> */}
+        </section>
+        
+        <Game></Game>
         <section className="middleSection">
             {/* <div className="creditsCont">
                 <div className="creditsRL">

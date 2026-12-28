@@ -72,7 +72,7 @@ export function Player ({topSection, videoref, audioref, playStatus, setPlayStat
             videoUI('on')     
 
             videoBg.current.style.setProperty('--letterBg', 1)
-            window.scrollTo(0,0)
+            // window.scrollTo(0,0)
             if (window.innerWidth < 600) {
                topSection.current.style.setProperty('--onPlayOpacity', 0.6)
             } else {
