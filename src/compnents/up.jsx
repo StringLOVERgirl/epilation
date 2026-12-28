@@ -12,6 +12,7 @@ import { use } from "react"
 import { Footer } from "./footer"
 import { Navigation } from "./navigation"
 import { Game } from "./game"
+import { Special } from "./special"
 
 
 
@@ -166,6 +167,14 @@ export function Up ({userAgent, isLoaded}) {
     },[playStatus])
 
     
+    const [isMobile2, setIsMobile2] = useState(window.innerWidth < 600)
+
+    useEffect(()=>{
+        const handleResize = () => setIsMobile2(window.innerWidth < 600)
+        window.addEventListener('resize', handleResize)
+        return () => window.removeEventListener('resize',handleResize)
+    }, [])
+
 
 
     return (
@@ -173,21 +182,7 @@ export function Up ({userAgent, isLoaded}) {
                     <div className="decorlogo"></div>
 
         <div className="header_cont">
-            <div className="special_cont">
-                    <div className="special_text special_top">
-                        <div className="sale">при первом визите</div><div className="minus">минус&nbsp;&nbsp;30%</div>
-                        <div className="">&nbsp;</div>
-                        <div className="sale_text">от чека</div>
-                    </div>
-                    <div className="special_text special_bottom">
-                        <div className="micro">и одна&nbsp;микрозона</div>
-                        <div className="free">в подарок</div>
-                    </div>
-                    <div className="game_offer">
-                        <div className="secret_anouns">секретный промокод</div>
-                        &nbsp;спрятан в игре
-                    </div>
-                </div>
+          { isMobile2 ? <></> : <Special></Special>}
             <header id="up">
                 <div 
                       className={`blurBg ${videoState.blurBg}`} 
@@ -201,7 +196,9 @@ export function Up ({userAgent, isLoaded}) {
                 <div className="text_cont">
                 <Uptext isLoaded={isLoaded}></Uptext>
                 </div>
+                { isMobile2 ? <Special></Special> : <></>}
             </header>
+            
         </div>
         <section className="upSection" ref={topSection}> 
             <div className="upOutter">

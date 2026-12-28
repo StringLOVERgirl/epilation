@@ -1786,8 +1786,40 @@ text-decoration: none;
     .decorlogo{
 display: none;
     }
+    header {
+      gap: unset;
+    }
     .special_cont {
+      /* display: none; */
+      position: relative;
+      left: 2em;
+      bottom: unset;
+      padding-top: unset;
+      padding-bottom: 0.5em;
+
+    }
+    .special_cont::before {
+      top: unset;
+
+    }
+    .sale, .sale_text, .minus {
+      font-size: 0.7em;
+      height: fit-content;
+    }
+    .sale {
+      white-space: nowrap;
+      letter-spacing: -1px;
+    }
+    .special_bottom {
       display: none;
+    }
+    .game_offer {
+      transform: unset;
+    }
+
+    .minus::after {
+      height: 1em;
+      /* transform: unset; */
     }
 
     .preloaderCont {
@@ -1820,10 +1852,21 @@ display: none;
     .navigation_cont {
       align-self: center;
       margin-inline: auto;
+      margin-bottom: 1.5em;
 
       flex-direction: column;
       gap: 0.5em;
       margin-top: 1em;
+    }
+    .upTextCont::after {
+      content: '';
+      display: block;
+      height: 1px;
+      background: var(--textColor);
+      margin-bottom: 0.5em;
+      width: 70vw;
+      transform: translateX(15vw);
+
     }
     .mob_navigation_second {
       display: flex;
