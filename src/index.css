@@ -1792,14 +1792,17 @@ display: none;
     .special_cont {
       /* display: none; */
       position: relative;
-      left: 2em;
+      left: 0;
+      padding-left: 0.5em;
       bottom: unset;
       padding-top: unset;
       padding-bottom: 0.5em;
+      flex-direction: row;
 
     }
     .special_cont::before {
       top: unset;
+      position: static;
 
     }
     .sale, .sale_text, .minus {
@@ -1810,11 +1813,18 @@ display: none;
       white-space: nowrap;
       letter-spacing: -1px;
     }
+    .special_top {
+      transform: translateY(0.25em);
+    }
     .special_bottom {
       display: none;
+      justify-content: center;
+      align-items: center;
+      /* flex-direction: column; */
     }
     .game_offer {
       transform: unset;
+      display: none;
     }
 
     .minus::after {
@@ -1859,14 +1869,20 @@ display: none;
       margin-top: 1em;
     }
     .upTextCont::after {
-      content: '';
+      content: '~';
       display: block;
-      height: 1px;
-      background: var(--textColor);
-      margin-bottom: 0.5em;
-      width: 70vw;
+      /* height: 1px; */
+      color: rgb(82 78 78 / 92%);
+      font-weight: 300;
+      font-size: 1em;
+      /* background: var(--textColor); */
+      /* margin-bottom: 0.5em; */
+      /* width: 70vw; */
       transform: translateX(15vw);
 
+    }
+    .upTextLeftCont {
+      padding-bottom: 0.5em;
     }
     .mob_navigation_second {
       display: flex;
