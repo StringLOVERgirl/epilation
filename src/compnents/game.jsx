@@ -4,10 +4,10 @@ export function Game() {
     const canvasRef = useRef(null);
 
     const [pos] = useState(() => ({
-        top: Math.floor(Math.random() * 50) + 15 + "%",
-        left: Math.floor(Math.random() * 50) + 15 + "%",
-    }));
-
+        top: `${Math.floor(Math.random() * 75) + 5}%`,  // от 5% до 79%
+        left: `${Math.floor(Math.random() * 75) + 5}%`, // от 5% до 79%
+      }));
+      
     useEffect(()=>{
         const canvas = canvasRef.current
         if (!canvas) return;
