@@ -1869,16 +1869,17 @@ display: none;
       margin-top: 1em;
     }
     .upTextCont::after {
-      content: '~';
+      content: '';
       display: block;
-      /* height: 1px; */
+      height: 1px;
       color: rgb(82 78 78 / 92%);
       font-weight: 300;
       font-size: 1em;
-      /* background: var(--textColor); */
+      background: rgb(82 78 78 / 92%);
       /* margin-bottom: 0.5em; */
-      /* width: 70vw; */
+      width: 70vw;
       transform: translateX(15vw);
+      margin-block: 0.7em;
 
     }
     .upTextLeftCont {
