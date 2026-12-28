@@ -1827,6 +1827,10 @@ display: none;
       display: none;
     }
 
+   .game_cont {
+    height: 70vh;
+   }
+
     .minus::after {
       height: 1.1em;
       /* transform: unset; */
