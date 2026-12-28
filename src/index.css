@@ -1828,7 +1828,7 @@ display: none;
     }
 
     .minus::after {
-      height: 1em;
+      height: 1.1em;
       /* transform: unset; */
     }
 
