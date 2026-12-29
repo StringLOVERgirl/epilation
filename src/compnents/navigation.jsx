@@ -13,7 +13,7 @@ export function Navigation(){
         <>
             { isMobile ? 
             <div className="navigation_cont">
-                <div className="nav go">запись</div>
+                <a href="#zapis" className="nav go">запись</a>
                 <div className="mob_navigation_second">
                    <div className="nav contact">контакты</div>
                    <div className="nav services">услуги</div>
@@ -21,7 +21,7 @@ export function Navigation(){
                 </div>
             </div> :
             <div className="navigation_cont">
-                <div className="nav go">запись</div>
+                <a href="#zapis" className="nav go">запись</a>
                 <div className="nav contact">контакты</div>
                 <div className="nav services">услуги</div>
                 <div className="nav price">прайс</div>

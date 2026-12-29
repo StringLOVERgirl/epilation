@@ -365,6 +365,7 @@ header {
   background: var(--textColor);
   color: whitesmoke;
   white-space: nowrap;
+  text-decoration: none;
 }
 
 .logo_main{
@@ -1772,6 +1773,33 @@ text-decoration: none;
     /* border: solid 1px #b9b9b9; */
     /* line-height: 0; */
   }
+  .subway_cont{
+    padding-top: 1em;
+    /* border: solid 1px white; */
+    /* border-radius: 25px; */
+    width: fit-content;
+    font-size: 1.1em;
+    padding-inline: 0.3em;
+    transform: translateX(-0.3em);    
+    position: relative;
+    display: flex;
+    gap: 0.2em;
+  }
+  .subway_text {
+    white-space: nowrap;
+  }
+  .subway_decor{
+    
+    height: 1px;
+    /* font-size: ; */
+    /* width: 5vw; */
+    /* margin-block: auto; */
+    /* background: #b9b9b998; */
+    /* margin-top: auto; */
+  }
+  .subway_cont_2 {
+    display: none;
+  }
 
   .copy_ftr {
     bottom: 1em;
@@ -1779,6 +1807,14 @@ text-decoration: none;
   }
 
   @media (max-width: 600px) {
+     .subway_cont_2 {
+    display: block;
+    position: absolute;
+    letter-spacing: -1px;
+    bottom: -1.3em;
+    font-size: 1em;
+    color: #b9b9b9;
+  }
 
     .preloader {
       bottom: 1em;

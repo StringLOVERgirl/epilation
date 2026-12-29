@@ -1,4 +1,4 @@
-import { useEffect } from "react"
+import { useEffect, useState } from "react"
 import { useInView } from "./observer"
 
 export function Footer(){
@@ -7,11 +7,19 @@ export function Footer(){
     let width = window.innerWidth
     let height = window.innerHeight
 
-    const [ref, isInView] = useInView(0.8)
+    const [ref, isInView] = useInView(0.6)
+
+    const [isMobile2, setIsMobile2] = useState(window.innerWidth < 600)
+
+    useEffect(()=>{
+        const handleResize = () => setIsMobile2(window.innerWidth < 600)
+        window.addEventListener('resize', handleResize)
+        return () => window.removeEventListener('resize',handleResize)
+    }, [])
    
 
     return (
-        <footer>
+        <footer id="zapis">
         <div className="footer_gradient"></div>
         <div className="footer_bg"></div>
 
@@ -37,6 +45,11 @@ export function Footer(){
                       <div className="ft_left_top">сделай шаг{width}/{height}</div>
                       <div className="ft_left_bottom"></div>
                  </div>
+                 {isMobile2?'':<div className="subway_cont">
+                    {/* <div className="subway_decor">`</div> */}
+                    <div className="subway_text">м. Курская</div>
+                    
+                 </div>}
             </div>
             
         </div>
@@ -66,6 +79,11 @@ export function Footer(){
             <div className="ft_text_right">
                 <div className="ft_left_top">сделай шаг</div>
                 <div className="ft_left_bottom"></div>
+            </div>
+            <div className="subway_cont subway_cont_2">
+                    {/* <div className="subway_decor">`</div> */}
+                    <div  className="subway_text">м. Курская</div>
+                    
             </div>
         </div>
         <div className="copy copy_ftr">© 2026 PRO Studio. Design by Meg. All rights reserved.</div>
