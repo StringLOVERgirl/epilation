@@ -42,7 +42,8 @@ export function Footer(){
                   <div className="ftr_column column_moscow">Москва</div>
                   <div className="ft_text_right2">
                       {/* <div className="ft_left_bottom"></div> */}
-                      <div className="ft_left_top">сделай шаг{width}/{height}</div>
+                      {/* <div className="ft_left_top">сделай шаг{width}/{height}</div> */}
+                      <div className="ft_left_top">сделай шаг</div>
                       <div className="ft_left_bottom"></div>
                  </div>
                  {isMobile2?'':<div className="subway_cont">
