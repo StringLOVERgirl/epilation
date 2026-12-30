@@ -114,6 +114,8 @@
     align-items: center; */
     clip-path: inset(0 0 0 0);
     transition: clip-path 1s var(--cubic);
+
+    
   }
 
   .preloader_precent_cont{
@@ -325,6 +327,9 @@
 }
 .sale {
   color: rgb(82 78 78 / 93%)
+}
+.sale, .minus, .sale_text {
+  color: rgb(49 45 45 / 78%)
 }
 .micro {
   width: fit-content;
@@ -1412,12 +1417,14 @@ header {
     width: 100vw;
     position: relative;
     color: var(--textColor);
-    /* background: red; */
+    background: #F7F5F2;
+    border-radius: 35px;
+    overflow: hidden;
   }
   .game_description {
     position: absolute;
     top: 0;
-    font-size: 3em;
+    font-size: 2.7m;
     color: white;
     z-index: 4;
     letter-spacing: -1px;
@@ -1479,6 +1486,16 @@ header {
   .secret_prize { 
     z-index: 1; /* нижний слой (под краской) */
     user-select: none; 
+    color: rgb(49 45 45 / 60%);
+    position: relative;
+  }
+  .secret_prize::after {
+    content: '';
+    display: block;
+    height: 3em;
+    transform: translateX(-7%);
+    width: 3em;
+    background: url(./assets/noun_Discount_2471369.svg) center / contain no-repeat;
   }
 
   footer {

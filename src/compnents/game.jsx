@@ -89,7 +89,7 @@ export function Game() {
 
     return (
         <div className="game_cont">
-            <div className="game_description">Игра, где спрятан промокод</div>
+            <div className="game_description">Игра, где спрятан промокод (стирай)</div>
             <div className="secret_prize" style={{ position: "absolute", top: pos.top, left: pos.left }}>
                 Epil10
             </div>
