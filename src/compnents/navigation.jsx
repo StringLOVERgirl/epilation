@@ -15,15 +15,15 @@ export function Navigation(){
             <div className="navigation_cont">
                 <a href="#zapis" className="nav go">запись</a>
                 <div className="mob_navigation_second">
-                   <div className="nav contact">контакты</div>
-                   <div className="nav services">услуги</div>
+                   <div className="nav contact">услуги</div>
+                   <div className="nav services">результат</div>
                    <div className="nav price">прайс</div>
                 </div>
             </div> :
             <div className="navigation_cont">
                 <a href="#zapis" className="nav go">запись</a>
-                <div className="nav contact">контакты</div>
-                <div className="nav services">услуги</div>
+                <div className="nav contact">услуги</div>
+                <div className="nav services">результат</div>
                 <div className="nav price">прайс</div>
             </div> 
             }
