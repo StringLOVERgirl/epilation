@@ -1,11 +1,12 @@
 import { useState, useRef, useEffect } from "react";
+import asteriskGreen from "../assets/asterisk_green.png";
 
 export function Game() {
     const canvasRef = useRef(null);
 
     const [pos] = useState(() => ({
-        top: Math.floor(Math.random() * 85) + 5 + "%",
-        left: Math.floor(Math.random() * 85) + 5 + "%",
+        top: Math.floor(Math.random() * 68) + 13 + "%",  // от 13% до 80% (с учетом высоты самой надписи)
+        left: Math.floor(Math.random() * 75) + 5 + "%",  // от 5% до 79%
       }));
 
     useEffect(()=>{
@@ -18,8 +19,10 @@ export function Game() {
 
          // 2. Затем получаем контекст и заливаем защитный слой градиентом
          const ctx = canvas.getContext("2d");
-         ctx.fillStyle = "#4e4a4a";
+         ctx.fillStyle = "#F7F5F2";
          ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+         
 
         // 3. Включаем режим «ластика»
         ctx.globalCompositeOperation = "destination-out";
@@ -28,6 +31,13 @@ export function Game() {
         ctx.lineJoin = "round";
 
         let isDrawing = false;
+
+        const spots = [[0.45, 0.48], [0.50, 0.44], [0.55, 0.49], [0.52, 0.55], [0.46, 0.54], [0.49, 0.50]];
+        spots.forEach(([px, py]) => {
+            ctx.beginPath();
+            ctx.arc(canvas.width * px, canvas.height * py, 28, 0, Math.PI * 2);
+            ctx.fill();
+        });
 
         // Считаем координаты курсора или пальца
         const getPos = (e) => {
@@ -88,12 +98,36 @@ export function Game() {
     }, [])
 
     return (
-        <div className="game_cont">
-            <div className="game_description">Игра, где спрятан промокод (стирай)</div>
-            <div className="secret_prize" style={{ position: "absolute", top: pos.top, left: pos.left }}>
-                Epil10
+        <div id="loalty" className="game_and_loalty_cont">
+            <div className="loalty_cont">
+                <div className="loalty_inner">
+                    <div className="loalty_title">
+                        <div className="our">Наша</div>
+                        программа лояльности</div>
+                    <div className="loalty_options">
+                        <div className="loalty_option">Первый визит</div>
+                        <div className="loalty_option">Бонус в игре</div>
+                        <div className="loalty_option">Баллы за друга</div>
+                        <div className="loalty_option">Комплексы</div>
+                    </div>
+                    <div className="options_description">
+                        <div className="optioncss option_game">Промокод из игры дает дополнительную скидку и может суммироваться с другими бонусами. Можно использовать один раз.</div>
+                        <div className="optioncss option_frined">Баллы за друга - когда по вашему приглашению к нам приходит ваш друг или подруга, мы открываем для вас бонусный счет, на который зачисляется 10% с каждого чека друга. Вы можете оплачивать баллами до 70% своего чека.</div>
+                        <div className="optioncss option_complex">Выгодные предложения на комплексы из нескольких зон.</div>
+                    </div>
+                </div>
             </div>
-            <canvas ref={canvasRef} className="game"></canvas>
+
+            <div className="game_cont">
+                <div className="game_decor"></div>
+                <div className="game_decor2"></div>
+                <div className="game_description">Игра, где спрятан промокод (потрите)</div>
+                <div className="secret_prize" style={{ position: "absolute", top: pos.top, left: pos.left }}>
+                    Epil10
+                </div>
+                <canvas ref={canvasRef} className="game"></canvas>
+            </div>
+
         </div>
     )
 }

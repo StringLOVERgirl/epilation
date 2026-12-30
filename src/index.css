@@ -364,6 +364,8 @@ header {
   border: var(--textColor) solid 1px;
   transform: translateY(-2px);
   height: fit-content;
+  text-decoration: none;
+  color:  var(--textColor);
 }
 .go {
   font-size: 1.2em;
@@ -1411,26 +1413,98 @@ header {
   }
 
 
-  /* game style */
+  /* game and loalty style */
+  .game_and_loalty_cont {
+    position: relative;
+    display: flex;
+    height: 90vh;
+    color: var(--textColor);
+    border-radius: 35px;
+    border: solid 2px #dcdcdc6e;
+  }
+  .loalty_cont{
+    width: 25vw;
+    overflow-y: auto;
+    scrollbar-width: none; /* прячет полосу в Firefox */
+    -ms-overflow-style: none;  /* прячет полосу в старых Edge / IE */
+  }
+  .loalty_cont::-webkit-scrollbar {
+  display: none; /* прячет полосу в Chrome, Safari, Яндекс.Браузере и новых Edge */
+}
+  .loalty_inner { 
+     /* font-size: 2.5em; */
+     padding: 1em;
+     letter-spacing: -1px;
+  }
+  .loalty_title { 
+    font-size: clamp(23px, 3vw, 42px);
+    margin-bottom: 0.6em;
+    line-height: 1;
+    
+  }
+  .loalty_options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75em;
+    margin-bottom: 3em;
+  }
+  .loalty_option {
+    white-space: nowrap;
+    font-size: clamp(13px, 1.3vw, 18px);
+    padding-inline: 0.5em;
+    border-radius: 25px;
+    background: #e1f599;
+    font-weight: 400;
+    text-transform: uppercase;
+  }
+  .options_description {
+     /* letter-spacing: 0px; */
+     line-height: 1.5;
+     display: flex;
+     flex-direction: column;
+     gap: 1em;
+  }
+  .optioncss { 
+    border-bottom: 1px solid #767676;
+    font-size: clamp(13px, 1.2vw, 16px);
+  }
+
+
   .game_cont {
     height: 90vh;
-    width: 100vw;
+    width: 75vw;
     position: relative;
     color: var(--textColor);
-    background: #F7F5F2;
+    background: #e1f599;
     border-radius: 35px;
     overflow: hidden;
+
+    margin-left: auto;
   }
+
+  /* Чтобы перевести 2.5em в плавное резиновое значение clamp(...), нужно умножить 2.5 на базовый размер шрифта (по умолчанию это 16px = 40px) и подставить это число как максимальный предел, а серединку в vw посчитать от ширины твоего макета (обычно 1440px).
+
+Формула перевода за 2 шага:
+
+1. Узнаём размер в пикселях: 2.5 × 16px = 40px (это максимум для десктопа).
+2. Переводим пиксели в vw под экран 1440px: делим 40 на 14.4 → получаем 2.8vw. */
   .game_description {
     position: absolute;
+    display: flex;
     top: 0;
-    font-size: 2.7em;
-    color: white;
+    font-size: 2.5em;
+    font-size: clamp(26px, 3.2vw, 48px);
+    color: var(--textColor);
     z-index: 4;
     letter-spacing: -1px;
     font-weight: 200;
-    padding: 0.5em;
+    padding: 0.35em;
+    /* top: 0.5em;
+    left: 0.2em; */
     pointer-events: none;
+    background: #e1f599;
+    border-radius: 35px;
+    /* padding-inline: 0.3em; */
   }
   .game {
     display: block;
@@ -1440,6 +1514,41 @@ header {
     z-index: 2; /* верхний слой (сама краска, перекрывает промокод) */
     touch-action: none; /* запрет скролла страницы при стирании пальцем */
   }
+  .game_decor { 
+    height: 25%;
+    width: 25%;
+    pointer-events: none;
+    position: absolute;
+    z-index: 3;
+    bottom: 0%;
+    left: 0;
+    opacity: 0.7;
+    /* transform: rotate(-30deg); */
+    /* border: solid; */
+    /* background: url(./assets/asterisk_green.png) center / 70% no-repeat; */
+    
+  }
+  .our {
+    position: relative;
+    width: fit-content;
+  }
+  .our::after {
+    content: '';
+    display: block;
+    right: -1em;
+    top: 0;
+    height: 0.9em;
+    aspect-ratio: 1/1;
+    position: absolute;
+    background: url(./assets/asterisk_green.png) center / contain no-repeat;
+  }
+ .errase {
+  background: #e1f599;
+  padding-inline: 0.3em;
+  width: fit-content;
+  border-radius: 35px;
+ }
+
   .game_offer { 
     margin-left: 0.25em;
     font-size: 0.9em;
@@ -1486,7 +1595,7 @@ header {
   .secret_prize { 
     z-index: 1; /* нижний слой (под краской) */
     user-select: none; 
-    color: rgb(49 45 45 / 60%);
+    color: #838181;
     position: relative;
   }
   .secret_prize::after {
@@ -1495,7 +1604,7 @@ header {
     height: 3em;
     transform: translateX(-7%);
     width: 3em;
-    background: url(./assets/noun_Discount_2471369.svg) center / contain no-repeat;
+    background: url(./assets/voucher_gray.png) center / contain no-repeat;
   }
 
   footer {
@@ -1875,6 +1984,32 @@ display: none;
       align-items: center;
       /* flex-direction: column; */
     }
+    .game_and_loalty_cont {
+      flex-direction: column;
+      height: fit-content;
+    }
+    .secret_prize::after { 
+      height: 2.5em;
+    }
+    .loalty_cont {
+      height: fit-content;
+      width: 100%;
+      margin-bottom: 0.5em;
+      /* background: url(./assets/layer-5-blurred.png) 60% center / auto 65%; */
+    }
+    .loalty_title {
+      font-size: clamp(28px, 3vw, 42px);
+    }
+    .loalty_options {
+      margin-bottom: 2.5em;
+    }
+    .loalty_option {
+      font-size: clamp(14px, 1.3vw, 18px);
+    }
+    .optioncss { 
+     font-size:  clamp(14px, 1.2vw, 16px)
+    }
+
     .game_offer {
       transform: unset;
       display: none;
@@ -1882,9 +2017,17 @@ display: none;
 
    .game_cont {
     height: 70vh;
+    width: 100%;
    }
    .game_description {
-    font-size: 2em;
+    font-size: 1.4em;
+    white-space: nowrap;
+    left: 50%;
+    transform: translateX(-50%);
+    padding-left: 0.5em;
+    /* background: unset; */
+    pointer-events: none;
+
    }
 
     .minus::after {

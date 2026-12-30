@@ -34,7 +34,7 @@ function App() {
             // 3. Иначе обновляем на экране новое значение
             return nextCount;
           });
-        },150)
+        },90)
 
         const ua = navigator.userAgent;
         const isIphone = /iPhone/.test(ua);

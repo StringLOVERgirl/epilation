@@ -16,14 +16,14 @@ export function Navigation(){
                 <a href="#zapis" className="nav go">запись</a>
                 <div className="mob_navigation_second">
                    <div className="nav contact">услуги</div>
-                   <div className="nav services">результат</div>
+                   <a href="#loalty" className="nav services">лояльность</a>
                    <div className="nav price">прайс</div>
                 </div>
             </div> :
             <div className="navigation_cont">
                 <a href="#zapis" className="nav go">запись</a>
                 <div className="nav contact">услуги</div>
-                <div className="nav services">результат</div>
+                <a href="#loalty" className="nav services">лояльность</a>
                 <div className="nav price">прайс</div>
             </div> 
             }
