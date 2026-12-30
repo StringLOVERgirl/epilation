@@ -1988,8 +1988,11 @@ display: none;
       flex-direction: column;
       height: fit-content;
     }
+    .secret_prize {
+      font-size: 0.8em;
+    }
     .secret_prize::after { 
-      height: 2.5em;
+      height: 2em;
     }
     .loalty_cont {
       height: fit-content;
