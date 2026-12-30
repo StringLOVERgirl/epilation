@@ -1883,6 +1883,9 @@ display: none;
    .game_cont {
     height: 70vh;
    }
+   .game_description {
+    font-size: 2em;
+   }
 
     .minus::after {
       height: 1.1em;
