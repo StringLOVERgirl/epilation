@@ -2644,7 +2644,7 @@ only screen
   } 
   @media (min-width: 1310px) {
     .game_description {
-          font-size: clamp(24px, 2.4vw, 46px);
+          font-size: clamp(24px, 2.6vw, 46px);
 
     }
   }
