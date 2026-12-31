@@ -84,7 +84,7 @@
     box-sizing: border-box;
     --cubic: cubic-bezier(0.65, 0, 0.35, 1);
     --darkMainColor: #d8c0d8;
-    --textColor: #4e4a4a;
+    --textColor: rgb(49 45 45 / 85%);
     --darkbg: #323030;
 
   }
@@ -283,6 +283,7 @@
   letter-spacing: -1px;
   color: rgb(82, 78, 78);
   color: rgb(82 78 78 / 92%);
+  /* color: red; */
   }
 .special_bottom{
   margin-top: auto;
@@ -329,7 +330,7 @@
   color: rgb(82 78 78 / 93%)
 }
 .sale, .minus, .sale_text {
-  color: rgb(49 45 45 / 78%)
+  color: var(--textColor)
 }
 .micro {
   width: fit-content;
@@ -1144,7 +1145,7 @@ header {
     bottom: -10px;
     right: -0.7em;
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue";
-    color: #6b6060;
+    color: var(--textColor);
     letter-spacing: -2px;
     /* z-index: -1; */
     filter: blur(3px);
@@ -1163,7 +1164,7 @@ header {
   .meg {
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue";
     text-transform: uppercase;
-    color: #6b6060;
+    color: var(--textColor);
     font-size: 9em;
     font-weight: 150;
     display: flex;
@@ -1493,7 +1494,7 @@ header {
     display: flex;
     top: 0;
     font-size: 2.5em;
-    font-size: clamp(26px, 3.2vw, 48px);
+    font-size: clamp(26px, 3vw, 48px);
     color: var(--textColor);
     z-index: 4;
     letter-spacing: -1px;
@@ -1853,7 +1854,7 @@ background: white; */
 }
 .home_text {
 font-size: 0.8em;
-color: #acabab;
+color: #b9b9b9;
 text-transform: uppercase;
 
 text-decoration: none;
@@ -1864,7 +1865,7 @@ text-decoration: none;
   /* height: 1.1em;
   aspect-ratio: 1/1; */
   display: flex;
-  color: rgb(49, 48, 48);
+  color: var(--textColor);
   /* background: url(./assets/noun-arrow-black.svg) center / contain no-repeat; */
   position: relative;
 }
@@ -2641,3 +2642,9 @@ only screen
       font-size: 1.5em;
     }
   } 
+  @media (min-width: 1310px) {
+    .game_description {
+          font-size: clamp(26px, 2.9vw, 48px);
+
+    }
+  }
