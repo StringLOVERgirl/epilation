@@ -22,7 +22,14 @@ export function Game() {
          ctx.fillStyle = "#F7F5F2";
          ctx.fillRect(0, 0, canvas.width, canvas.height);
 
-         
+         // заливае декор затерку поверх слоя бежевого не дырой а поверх
+         ctx.fillStyle = "#E1F599"; // Подставь свой HEX-код зелёного цвета
+         const spots = [[0.45, 0.48], [0.50, 0.44], [0.55, 0.49], [0.52, 0.55], [0.46, 0.54], [0.49, 0.50]];
+         spots.forEach(([px, py]) => {
+             ctx.beginPath();
+             ctx.arc(canvas.width * px, canvas.height * py, 28, 0, Math.PI * 2);
+             ctx.fill();
+         });
 
         // 3. Включаем режим «ластика»
         ctx.globalCompositeOperation = "destination-out";
@@ -32,12 +39,7 @@ export function Game() {
 
         let isDrawing = false;
 
-        const spots = [[0.45, 0.48], [0.50, 0.44], [0.55, 0.49], [0.52, 0.55], [0.46, 0.54], [0.49, 0.50]];
-        spots.forEach(([px, py]) => {
-            ctx.beginPath();
-            ctx.arc(canvas.width * px, canvas.height * py, 28, 0, Math.PI * 2);
-            ctx.fill();
-        });
+       
 
         // Считаем координаты курсора или пальца
         const getPos = (e) => {
