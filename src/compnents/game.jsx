@@ -1,5 +1,6 @@
 import { useState, useRef, useEffect } from "react";
 import asteriskGreen from "../assets/asterisk_green.png";
+import { Loalty } from "./loalty";
 
 export function Game() {
     const canvasRef = useRef(null);
@@ -162,38 +163,8 @@ ctx.restore();
 
     return (
         <div id="loalty" className="game_and_loalty_cont">
-            <div className="loalty_cont">
-                <div className="loalty_inner">
-                    <div className="loalty_title">
-                        <div className="our">Наша</div>
-                        программа лояльности</div>
-                    <div className="loalty_options">
-                        <div className="loalty_option">Первый визит</div>
-                        <div className="loalty_option">Бонус в игре</div>
-                        <div className="loalty_option">Баллы за друга</div>
-                        <div className="loalty_option">Комплексы</div>
-                    </div>
-                    <div className="options_description">
-                       
-                        <div className="option_cont option_first_cont">
-                            <div className="option_number">/</div>
-                            <div className="optioncss option_first">Минус 30% при первом посещенеии, а так же одна микро-зона в подарок.</div>
-                       </div>
-                        <div className="option_cont option_game_cont">
-                            <div className="option_number">/</div>
-                            <div className="optioncss option_game">Промокод из игры дает дополнительную скидку и может суммироваться с другими бонусами. Можно использовать один раз.</div>
-                        </div>
-                        <div className="option_cont option_friend_cont">
-                            <div className="option_number">/</div>
-                            <div className="optioncss option_frined">Баллы за друга - когда по вашему приглашению к нам приходит ваш друг или подруга, мы открываем для вас бонусный счет, на который зачисляется 10% с каждого чека друга. Вы можете оплачивать баллами до 70% своего чека.</div>
-                        </div>
-                        <div className="option_cont option_complex_cont">
-                            <div className="option_number">/</div>
-                            <div className="optioncss option_complex">Выгодные предложения на комплексы из нескольких зон.</div>
-                        </div>
-                    </div>
-                </div>
-            </div>
+
+           <Loalty></Loalty>
 
             <div className="game_cont">
                 <div className="game_decor"></div>

@@ -7,7 +7,7 @@ export function Footer(){
     let width = window.innerWidth
     let height = window.innerHeight
 
-    const [ref, isInView] = useInView(0.6)
+    const [ref, isInView] = useInView(0.4)
 
     const [isMobile2, setIsMobile2] = useState(window.innerWidth < 600)
 
