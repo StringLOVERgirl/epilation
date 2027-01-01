@@ -626,6 +626,7 @@ header {
     transform-origin: 60vw center;
     width: 100%;
     position: absolute;
+    /* background: url(./assets/image-opacity.png) center / cover; */
     animation: maskbg 60s linear infinite;
   }
 
@@ -1413,7 +1414,9 @@ header {
     padding-bottom: 0.15em;
   }
 
-
+.df {
+  /* background: url(./assets/leaves_shadow.jpeg) center / cover fixed; */
+}
   /* game and loalty style */
   .game_and_loalty_cont {
     position: relative;
@@ -1421,13 +1424,32 @@ header {
     height: 90vh;
     color: var(--textColor);
     border-radius: 35px;
-    border: solid 2px #dcdcdc6e;
+    border: solid 3px #dcdcdc6e;
+    background: url(./assets/bg_white_blur.jpeg) center / cover no-repeat;
+
+    overflow: hidden;
   }
+  .infinity {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    font-size: 1.5em;
+    color: var(--textColor);
+    font-weight: 200;
+    padding: 1em;
+    z-index: 3;
+  }
+  
   .loalty_cont{
     width: 25vw;
     overflow-y: auto;
     scrollbar-width: none; /* прячет полосу в Firefox */
     -ms-overflow-style: none;  /* прячет полосу в старых Edge / IE */
+
+    pointer-events: none;
+    width: 100%;
+    position: absolute;
+    z-index: 3;
   }
   .loalty_cont::-webkit-scrollbar {
   display: none; /* прячет полосу в Chrome, Safari, Яндекс.Браузере и новых Edge */
@@ -1440,7 +1462,7 @@ header {
   .loalty_title { 
     font-size: clamp(23px, 3vw, 42px);
     margin-bottom: 0.6em;
-    line-height: 1;
+    line-height: 0.7;
     
   }
   .loalty_options {
@@ -1457,6 +1479,8 @@ header {
     background: #e1f599;
     font-weight: 400;
     text-transform: uppercase;
+    mix-blend-mode: difference
+
   }
   .options_description {
      /* letter-spacing: 0px; */
@@ -1465,15 +1489,44 @@ header {
      flex-direction: column;
      gap: 1em;
   }
+  .option_cont {
+    width: 40%;
+    /* display: flex; */
+    /* background: rgb(3, 3, 3); */
+    /* border-radius: 25px; */
+ 
+  }
+  .option_number {
+    /* display: ; */
+    margin-bottom: 0.25em;
+    /* padding-left: 1em; */
+    font-size:  clamp(11px, 1.1vw, 15px);
+  }
   .optioncss { 
-    border-bottom: 1px solid #767676;
-    font-size: clamp(13px, 1.2vw, 16px);
+    /* border-bottom: 1px solid #767676b1; */
+    /* border-top: 1px solid #767676b1; */
+    font-size: clamp(13px, 1.4vw, 23px);
+    line-height: 1;
+  }
+  .option_first_cont {
+ 
+    /* transform: translate(20%); */
+    /* display: none; */
+  }
+  .option_game_cont {
+        transform: translate(20%);
+  }
+  .option_friend_cont { 
+    transform: translateX(85%);
+  }
+  .option_complex_cont { 
+    transform: translateX(20%);
   }
 
 
   .game_cont {
     height: 90vh;
-    width: 75vw;
+    width: 100%;
     position: relative;
     color: var(--textColor);
     background: #e1f599;
@@ -1489,24 +1542,45 @@ header {
 
 1. Узнаём размер в пикселях: 2.5 × 16px = 40px (это максимум для десктопа).
 2. Переводим пиксели в vw под экран 1440px: делим 40 на 14.4 → получаем 2.8vw. */
+.game_desc_cont {
+  position: absolute;
+  display: flex;
+  top: 0;
+  z-index: 4;
+  right: 0;
+  flex-direction: column;
+  /* gap: 0; */
+  padding: 0.35em;
+  letter-spacing: -1px;
+  font-weight: 200;
+
+  pointer-events: none;
+}
   .game_description {
-    position: absolute;
-    display: flex;
-    top: 0;
+
     font-size: 2.5em;
-    font-size: clamp(26px, 3vw, 48px);
+    font-size: clamp(16px, 2.3vw, 44px);
     color: var(--textColor);
-    z-index: 4;
-    letter-spacing: -1px;
-    font-weight: 200;
-    padding: 0.35em;
+
+    
+    /* padding: 0.35em; */
     /* top: 0.5em;
     left: 0.2em; */
     pointer-events: none;
-    background: #e1f599;
+    /* border:solid #e1f599; */
     border-radius: 35px;
     /* padding-inline: 0.3em; */
+
   }
+  .errase {
+    background: #e1f599;
+    padding-inline: 0.5em;
+    width: fit-content;
+    font-size: clamp(15px, 1.7vw, 40px);
+    border-radius: 35px;
+    margin-left: 25%;
+   }
+  
   .game {
     display: block;
     width: 100%;
@@ -1543,12 +1617,7 @@ header {
     position: absolute;
     background: url(./assets/asterisk_green.png) center / contain no-repeat;
   }
- .errase {
-  background: #e1f599;
-  padding-inline: 0.3em;
-  width: fit-content;
-  border-radius: 35px;
- }
+
 
   .game_offer { 
     margin-left: 0.25em;
@@ -1598,6 +1667,8 @@ header {
     user-select: none; 
     color: #838181;
     position: relative;
+    /* color: white; */
+    /* font-size: 2em; */
   }
   .secret_prize::after {
     content: '';
@@ -1611,6 +1682,7 @@ header {
   footer {
     height: 80vh;
     background: url(./assets/layer-5-blurred.png) center / cover;
+    
     background-color: #312e2e;
     position: relative;
     overflow: hidden;
@@ -1997,15 +2069,29 @@ display: none;
     }
     .loalty_cont {
       height: fit-content;
-      width: 100%;
+      width: 98%;
+      /* margin-inline: auto; */
+      left: 50%;
+      transform: translate(-50%);
+      /* padding-inline: 65vw; */
       margin-bottom: 0.5em;
+      overflow: hidden;
       /* background: url(./assets/layer-5-blurred.png) 60% center / auto 65%; */
+    }
+    .option_friend_cont {
+      transform: translateX(40%);
+      width: 75%;
+    }
+    .option_complex_cont {
+      transform: translateX(8%);
     }
     .loalty_title {
       font-size: clamp(28px, 3vw, 42px);
     }
     .loalty_options {
       margin-bottom: 2.5em;
+      gap: 0.5em;
+      margin-bottom: 1.5em;
     }
     .loalty_option {
       font-size: clamp(14px, 1.3vw, 18px);
@@ -2013,6 +2099,15 @@ display: none;
     .optioncss { 
      font-size:  clamp(14px, 1.2vw, 16px)
     }
+    .game_desc_cont {
+      top: unset;
+      bottom: 0em;
+      right: 0;
+      width: fit-content;
+      /* transform: translateX(-50%); */
+      
+    }
+
 
     .game_offer {
       transform: unset;
@@ -2020,14 +2115,19 @@ display: none;
     }
 
    .game_cont {
-    height: 70vh;
+    height: 80vh;
     width: 100%;
    }
+   .option_cont { 
+    width: 70%;
+   }
    .game_description {
-    font-size: 1.4em;
+    /* font-size: 1.4em; */
     white-space: nowrap;
-    left: 50%;
-    transform: translateX(-50%);
+    /* left: 50%; */
+    right: 0;
+
+    /* transform: translateX(-50%); */
     padding-left: 0.5em;
     /* background: unset; */
     pointer-events: none;
