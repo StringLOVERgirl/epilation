@@ -3,7 +3,7 @@ export function Special() {
     return(
         <div className="special_cont">
         <div className="special_text special_top">
-            <div className="sale">при первом визите</div><div className="minus">минус&nbsp;&nbsp;30%</div>
+            <div className="sale">при первом визите</div><div className="minus">минус&nbsp;30%</div>
             <div className="">&nbsp;</div>
             <div className="sale_text">от чека</div>
         </div>
