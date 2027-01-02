@@ -324,7 +324,7 @@
 }
 .minus {
   letter-spacing: -1px;
-  padding-inline: 0.2em;
+  /* padding-inline: 0.2em; */
   /* font-style: italic; */
   /* transform: translateY(-1px); */
   /* border: solid 1px rgb(82, 78, 78); */
@@ -332,7 +332,7 @@
   position: relative;
 }
 .minus::after {
-  content: '';
+  /* content: ''; */
   width: 100%;
   display: block;
    border: solid 1px rgb(82, 78, 78);
