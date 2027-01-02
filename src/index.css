@@ -2817,4 +2817,7 @@ only screen
           font-size: clamp(24px, 2vw, 46px);
 
     }
+    .errase {
+      font-size: clamp(15px, 1.5vw, 40px);
+    }
   }
