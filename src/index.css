@@ -1610,7 +1610,7 @@ header {
   .game_description {
 
     font-size: 2.5em;
-    font-size: clamp(16px, 2.3vw, 44px);
+    font-size: clamp(16px, 2.3vw, 42px);
     color: var(--textColor);
 
     
@@ -2814,7 +2814,7 @@ only screen
   } 
   @media (min-width: 1310px) {
     .game_description {
-          font-size: clamp(24px, 2.6vw, 46px);
+          font-size: clamp(24px, 2.5vw, 46px);
 
     }
   }
